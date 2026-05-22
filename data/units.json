@@ -1,0 +1,1105 @@
+{
+  "Space Marines": {
+    "characters": [
+      {"name": "Chapter Master", "role": "central_commander"},
+      {"name": "Captain", "role": "company_leader"},
+      {"name": "Lieutenant", "role": "lieutenant"},
+      {"name": "Chaplain", "role": "spiritual_leader"},
+      {"name": "Librarian", "role": "psyker"},
+      {"name": "Techmarine", "role": "tech_specialist"},
+      {"name": "Apothecary", "role": "medic"}
+    ],
+    "battleline": [
+      {"name": "Intercessors", "role": "core_troops"},
+      {"name": "Assault Intercessors", "role": "melee_troops"},
+      {"name": "Heavy Intercessors", "role": "heavy_troops"},
+      {"name": "Infiltrators", "role": "scout_troops"},
+      {"name": "Incursors", "role": "scout_troops"},
+      {"name": "Scout Squad", "role": "scout_troops"},
+      {"name": "Tactical Squad", "role": "core_troops"}
+    ],
+    "elite": [
+      {"name": "Terminators", "role": "heavy_assault"},
+      {"name": "Bladeguard Veterans", "role": "elite_melee"},
+      {"name": "Sternguard Veterans", "role": "elite_ranged"},
+      {"name": "Vanguard Veterans", "role": "jump_assault"},
+      {"name": "Company Veterans", "role": "veteran_troops"},
+      {"name": "Centurions", "role": "heavy_armor"},
+      {"name": "Aggressors", "role": "close_fire_support"}
+    ],
+    "fast_attack": [
+      {"name": "Inceptors", "role": "jump_assault"},
+      {"name": "Suppressors", "role": "jump_support"},
+      {"name": "Reivers", "role": "jump_assault"},
+      {"name": "Assault Squad", "role": "jump_assault"},
+      {"name": "Outriders", "role": "bike_troops"},
+      {"name": "Bike Squad", "role": "bike_troops"},
+      {"name": "Land Speeders", "role": "fast_skimmer"}
+    ],
+    "heavy_support": [
+      {"name": "Devastator Squad", "role": "heavy_weapons"},
+      {"name": "Hellblasters", "role": "plasma_troops"},
+      {"name": "Eradicators", "role": "anti_tank"},
+      {"name": "Eliminators", "role": "snipers"}
+    ],
+    "dreadnoughts": [
+      {"name": "Redemptor Dreadnought", "role": "heavy_dreadnought"},
+      {"name": "Ballistus Dreadnought", "role": "ranged_dreadnought"},
+      {"name": "Brutalis Dreadnought", "role": "melee_dreadnought"},
+      {"name": "Venerable Dreadnought", "role": "veteran_dreadnought"},
+      {"name": "Ironclad Dreadnought", "role": "assault_dreadnought"},
+      {"name": "Contemptor Dreadnought", "role": "heresy_dreadnought"}
+    ],
+    "vehicles": [
+      {"name": "Rhino", "role": "transport"},
+      {"name": "Razorback", "role": "armed_transport"},
+      {"name": "Impulsor", "role": "grav_transport"},
+      {"name": "Repulsor", "role": "heavy_grav_tank"},
+      {"name": "Repulsor Executioner", "role": "plasma_tank"},
+      {"name": "Predator", "role": "main_battle_tank"},
+      {"name": "Gladiator", "role": "light_tank"},
+      {"name": "Land Raider", "role": "heavy_transport"}
+    ],
+    "aircraft": [
+      {"name": "Stormhawk Interceptor", "role": "dogfighter"},
+      {"name": "Stormtalon Gunship", "role": "close_support"},
+      {"name": "Stormraven Gunship", "role": "transport_gunship"}
+    ]
+  },
+  "Black Templars": {
+    "characters": [
+      {"name": "High Marshal Helbrecht", "role": "central_commander"},
+      {"name": "Castellan", "role": "company_leader"},
+      {"name": "Emperor's Champion", "role": "champion"},
+      {"name": "Chaplain", "role": "spiritual_leader"},
+      {"name": "Grimaldus", "role": "legendary_chaplain"}
+    ],
+    "battleline": [
+      {"name": "Crusader Squad", "role": "core_troops"},
+      {"name": "Intercessors", "role": "core_troops"},
+      {"name": "Assault Intercessors", "role": "melee_troops"}
+    ],
+    "elite": [
+      {"name": "Sword Brethren", "role": "elite_melee"},
+      {"name": "Terminators", "role": "heavy_assault"},
+      {"name": "Bladeguard Veterans", "role": "elite_melee"}
+    ],
+    "fast_attack": [
+      {"name": "Attack Bikes", "role": "bike_troops"},
+      {"name": "Land Speeders", "role": "fast_skimmer"}
+    ],
+    "heavy_support": [
+      {"name": "Devastator Squad", "role": "heavy_weapons"},
+      {"name": "Hellblasters", "role": "plasma_troops"}
+    ],
+    "vehicles": [
+      {"name": "Rhino", "role": "transport"},
+      {"name": "Land Raider Crusader", "role": "assault_transport"}
+    ]
+  },
+  "Blood Angels": {
+    "characters": [
+      {"name": "Dante", "role": "central_commander"},
+      {"name": "Captain", "role": "company_leader"},
+      {"name": "Sanguinary Priest", "role": "medic"},
+      {"name": "Chaplain", "role": "spiritual_leader"},
+      {"name": "Librarian", "role": "psyker"},
+      {"name": "Mephiston", "role": "legendary_librarian"},
+      {"name": "Astorath", "role": "death_company_chaplain"}
+    ],
+    "battleline": [
+      {"name": "Intercessors", "role": "core_troops"},
+      {"name": "Assault Intercessors", "role": "melee_troops"},
+      {"name": "Scout Squad", "role": "scout_troops"}
+    ],
+    "elite": [
+      {"name": "Sanguinary Guard", "role": "elite_jump_assault"},
+      {"name": "Death Company", "role": "berserkers"},
+      {"name": "Terminators", "role": "heavy_assault"},
+      {"name": "Bladeguard Veterans", "role": "elite_melee"},
+      {"name": "Sanguinary Guard Ancient", "role": "banner_bearer"}
+    ],
+    "fast_attack": [
+      {"name": "Inceptors", "role": "jump_assault"},
+      {"name": "Assault Squad", "role": "jump_assault"},
+      {"name": "Sanguinary Guard", "role": "jump_assault"}
+    ],
+    "heavy_support": [
+      {"name": "Devastator Squad", "role": "heavy_weapons"},
+      {"name": "Furioso Dreadnought", "role": "melee_dreadnought"}
+    ],
+    "vehicles": [
+      {"name": "Rhino", "role": "transport"},
+      {"name": "Baal Predator", "role": "assault_tank"},
+      {"name": "Land Raider", "role": "heavy_transport"}
+    ]
+  },
+  "Dark Angels": {
+    "characters": [
+      {"name": "Azrael", "role": "central_commander"},
+      {"name": "Belial", "role": "deathwing_commander"},
+      {"name": "Sammael", "role": "ravenwing_commander"},
+      {"name": "Asmodai", "role": "interrogator_chaplain"},
+      {"name": "Ezekiel", "role": "librarian"},
+      {"name": "Luther", "role": "fallen_chapter_master"}
+    ],
+    "battleline": [
+      {"name": "Intercessors", "role": "core_troops"},
+      {"name": "Assault Intercessors", "role": "melee_troops"},
+      {"name": "Scout Squad", "role": "scout_troops"}
+    ],
+    "elite": [
+      {"name": "Deathwing Terminators", "role": "heavy_assault"},
+      {"name": "Deathwing Knights", "role": "elite_melee"},
+      {"name": "Company Veterans", "role": "veteran_troops"},
+      {"name": "Bladeguard Veterans", "role": "elite_melee"}
+    ],
+    "fast_attack": [
+      {"name": "Ravenwing Black Knights", "role": "elite_bike_troops"},
+      {"name": "Ravenwing Bikers", "role": "bike_troops"},
+      {"name": "Land Speeders", "role": "fast_skimmer"},
+      {"name": "Nephilim Jetfighter", "role": "aircraft"}
+    ],
+    "heavy_support": [
+      {"name": "Devastator Squad", "role": "heavy_weapons"},
+      {"name": "Darkshroud", "role": "stealth_support"}
+    ],
+    "vehicles": [
+      {"name": "Rhino", "role": "transport"},
+      {"name": "Land Raider", "role": "heavy_transport"},
+      {"name": "Vindicator", "role": "siege_tank"}
+    ]
+  },
+  "Space Wolves": {
+    "characters": [
+      {"name": "Logan Grimnar", "role": "central_commander"},
+      {"name": "Wolf Lord", "role": "company_leader"},
+      {"name": "Rune Priest", "role": "psyker"},
+      {"name": "Wolf Priest", "role": "spiritual_leader"},
+      {"name": "Iron Priest", "role": "tech_specialist"},
+      {"name": "Bjorn the Fell-Handed", "role": "legendary_dreadnought"},
+      {"name": "Njal Stormcaller", "role": "legendary_rune_priest"}
+    ],
+    "battleline": [
+      {"name": "Grey Hunters", "role": "core_troops"},
+      {"name": "Blood Claws", "role": "assault_troops"},
+      {"name": "Intercessors", "role": "core_troops"}
+    ],
+    "elite": [
+      {"name": "Wolf Guard", "role": "veteran_troops"},
+      {"name": "Terminators", "role": "heavy_assault"},
+      {"name": "Wolf Guard Terminators", "role": "elite_assault"},
+      {"name": "Bladeguard Veterans", "role": "elite_melee"}
+    ],
+    "fast_attack": [
+      {"name": "Swiftclaws", "role": "bike_troops"},
+      {"name": "Skyclaws", "role": "jump_assault"},
+      {"name": "Landspeeders", "role": "fast_skimmer"},
+      {"name": "Wulfen", "role": "beast_troops"}
+    ],
+    "heavy_support": [
+      {"name": "Long Fangs", "role": "heavy_weapons"},
+      {"name": "Hellblasters", "role": "plasma_troops"}
+    ],
+    "vehicles": [
+      {"name": "Rhino", "role": "transport"},
+      {"name": "Land Raider", "role": "heavy_transport"},
+      {"name": "Stormwolf", "role": "transport_gunship"}
+    ]
+  },
+  "Grey Knights": {
+    "characters": [
+      {"name": "Grand Master", "role": "central_commander"},
+      {"name": "Brother Captain", "role": "company_leader"},
+      {"name": "Brotherhood Champion", "role": "champion"},
+      {"name": "Librarian", "role": "psyker"},
+      {"name": "Voldus", "role": "legendary_grand_master"},
+      {"name": "Kaldor Draigo", "role": "supreme_grand_master"}
+    ],
+    "battleline": [
+      {"name": "Strike Squad", "role": "core_troops"},
+      {"name": "Interceptor Squad", "role": "teleport_troops"},
+      {"name": "Purgation Squad", "role": "heavy_troops"},
+      {"name": "Purifier Squad", "role": "elite_troops"}
+    ],
+    "elite": [
+      {"name": "Paladin Squad", "role": "elite_melee"},
+      {"name": "Terminator Squad", "role": "heavy_assault"},
+      {"name": "Grey Knight Dreadnought", "role": "dreadnought"},
+      {"name": "Crowe", "role": "blade_master"}
+    ],
+    "fast_attack": [
+      {"name": "Interceptor Squad", "role": "teleport_assault"},
+      {"name": "Nemesis Dreadknight", "role": "giant_dreadnought"}
+    ],
+    "heavy_support": [
+      {"name": "Purgation Squad", "role": "heavy_weapons"},
+      {"name": "Nemesis Dreadknight", "role": "heavy_support"}
+    ],
+    "vehicles": [
+      {"name": "Rhino", "role": "transport"},
+      {"name": "Land Raider", "role": "heavy_transport"}
+    ]
+  },
+  "Adeptus Custodes": {
+    "characters": [
+      {"name": "Shield-Captain", "role": "central_commander"},
+      {"name": "Captain-General", "role": "supreme_commander"},
+      {"name": "Trajann Valoris", "role": "legendary_captain"},
+      {"name": "Vexillus Praetor", "role": "standard_bearer"}
+    ],
+    "battleline": [
+      {"name": "Custodian Guard", "role": "core_troops"},
+      {"name": "Wardens", "role": "heavy_troops"}
+    ],
+    "elite": [
+      {"name": "Allarus Custodians", "role": "elite_melee"},
+      {"name": "Vertus Praetors", "role": "jetbike_troops"},
+      {"name": "Aquilan Custodes", "role": "terminator_troops"},
+      {"name": "Sagittarum Guard", "role": "ranged_troops"}
+    ],
+    "fast_attack": [
+      {"name": "Vertus Praetors", "role": "jetbike_assault"}
+    ],
+    "heavy_support": [
+      {"name": "Calladius Grav-Tank", "role": "grav_tank"},
+      {"name": "Coronus Grav-Carrier", "role": "transport"}
+    ],
+    "vehicles": [
+      {"name": "Coronus Grav-Carrier", "role": "transport"},
+      {"name": "Calladius Grav-Tank", "role": "support_tank"}
+    ]
+  },
+  "Astra Militarum": {
+    "characters": [
+      {"name": "Company Commander", "role": "central_commander"},
+      {"name": "Lord Castellan Creed", "role": "legendary_commander"},
+      {"name": "Commissar", "role": "morale_officer"},
+      {"name": "Yarrick", "role": "legendary_commissar"},
+      {"name": "Primaris Psyker", "role": "psyker"},
+      {"name": "Tech-Priest Enginseer", "role": "tech_specialist"},
+      {"name": "Ministorum Priest", "role": "spiritual_leader"},
+      {"name": "Lord Solar Leontus", "role": "tank_commander"}
+    ],
+    "battleline": [
+      {"name": "Cadian Shock Troops", "role": "core_troops", "is_swarm": true},
+      {"name": "Catachan Jungle Fighters", "role": "core_troops", "is_swarm": true},
+      {"name": "Kasrkin", "role": "elite_troops"},
+      {"name": "Infantry Squad", "role": "core_troops", "is_swarm": true},
+      {"name": "Conscripts", "role": "swarm_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Veteran Guardsmen", "role": "veteran_troops"},
+      {"name": "Command Squad", "role": "command_troops"},
+      {"name": "Heavy Weapons Team", "role": "heavy_weapons"},
+      {"name": "Special Weapons Team", "role": "special_weapons"},
+      {"name": "Ogryn", "role": "heavy_infantry"},
+      {"name": "Bullgryn", "role": "heavy_guard"}
+    ],
+    "fast_attack": [
+      {"name": "Scout Sentinels", "role": "scout_vehicle"},
+      {"name": "Armoured Sentinels", "role": "light_vehicle"},
+      {"name": "Rough Riders", "role": "cavalry"},
+      {"name": "Tempestus Scions", "role": "elite_troops"}
+    ],
+    "heavy_support": [
+      {"name": "Leman Russ Battle Tank", "role": "main_battle_tank"},
+      {"name": "Leman Russ Demolisher", "role": "siege_tank"},
+      {"name": "Leman Russ Executioner", "role": "plasma_tank"},
+      {"name": "Basilisk", "role": "artillery"},
+      {"name": "Manticore", "role": "rocket_artillery"},
+      {"name": "Wyvern", "role": "anti_infantry"},
+      {"name": "Hellhound", "role": "flame_tank"},
+      {"name": "Deathstrike", "role": "icbm"}
+    ],
+    "vehicles": [
+      {"name": "Chimera", "role": "transport"},
+      {"name": "Taurox", "role": "transport"},
+      {"name": "Baneblade", "role": "super_heavy"},
+      {"name": "Shadowsword", "role": "super_heavy_destroyer"}
+    ],
+    "lords_of_war": [
+      {"name": "Baneblade", "role": "super_heavy_tank"},
+      {"name": "Shadowsword", "role": "super_heavy_destroyer"},
+      {"name": "Stormlord", "role": "super_heavy_transport"}
+    ]
+  },
+  "Adeptus Mechanicus": {
+    "characters": [
+      {"name": "Tech-Priest Dominus", "role": "central_commander"},
+      {"name": "Belisarius Cawl", "role": "legendary_fabricator"},
+      {"name": "Datasmith", "role": "tech_specialist"},
+      {"name": "Enginseer", "role": "tech_specialist"}
+    ],
+    "battleline": [
+      {"name": "Skitarii Rangers", "role": "ranged_troops"},
+      {"name": "Skitarii Vanguard", "role": "assault_troops"}
+    ],
+    "elite": [
+      {"name": "Kataphron Destroyers", "role": "heavy_support"},
+      {"name": "Kataphron Breachers", "role": "heavy_assault"},
+      {"name": "Servitors", "role": "support_units"},
+      {"name": "Pteraxii Sterylizors", "role": "jump_troops"},
+      {"name": "Pteraxii Skystalkers", "role": "jump_troops"}
+    ],
+    "fast_attack": [
+      {"name": "Sicarian Infiltrators", "role": "infiltration_troops"},
+      {"name": "Sicarian Ruststalkers", "role": "melee_troops"},
+      {"name": "Ironstrider Ballistarii", "role": "walker"},
+      {"name": "Sydonian Dragoons", "role": "cavalry_walker"}
+    ],
+    "heavy_support": [
+      {"name": "Onager Dunecrawler", "role": "heavy_walker"},
+      {"name": "Archaeopter Fusilave", "role": "aircraft"},
+      {"name": "Archaeopter Stratoraptor", "role": "aircraft"},
+      {"name": "Archaeopter Transvector", "role": "transport_aircraft"}
+    ],
+    "vehicles": [
+      {"name": "Archaeopter Fusilave", "role": "support_aircraft"},
+      {"name": "Archaeopter Stratoraptor", "role": "attack_aircraft"}
+    ]
+  },
+  "Sisters of Battle": {
+    "characters": [
+      {"name": "Canoness", "role": "central_commander"},
+      {"name": "Saint Celestine", "role": "living_saint"},
+      {"name": "Junith Eruita", "role": "martyred_saint"},
+      {"name": "Mistress of Repentance", "role": "repentia_leader"},
+      {"name": "Hospitalier", "role": "medic"},
+      {"name": "Dialogus", "role": "speaker"},
+      {"name": "Imagifier", "role": "standard_bearer"}
+    ],
+    "battleline": [
+      {"name": "Battle Sisters", "role": "core_troops"},
+      {"name": "Celestians", "role": "elite_troops"},
+      {"name": "Dominions", "role": "special_weapons"}
+    ],
+    "elite": [
+      {"name": "Seraphim", "role": "jump_assault"},
+      {"name": "Retributors", "role": "heavy_weapons"},
+      {"name": "Repentia", "role": "fanatical_melee"},
+      {"name": "Mortifiers", "role": "melee_walker"},
+      {"name": "Paragon Warsuit", "role": "heavy_walker"},
+      {"name": "Celestine", "role": "living_saint"}
+    ],
+    "fast_attack": [
+      {"name": "Seraphim", "role": "jump_assault"},
+      {"name": "Zephyrim", "role": "jump_assault"}
+    ],
+    "heavy_support": [
+      {"name": "Exorcist", "role": "artillery"},
+      {"name": "Retributors", "role": "heavy_weapons"},
+      {"name": "Penitent Engines", "role": "melee_walker"}
+    ],
+    "vehicles": [
+      {"name": "Immolator", "role": "flame_transport"},
+      {"name": "Rhino", "role": "transport"},
+      {"name": "Repressor", "role": "transport"}
+    ]
+  },
+  "Imperial Knights": {
+    "characters": [
+      {"name": "Knight Commander", "role": "central_commander"},
+      {"name": "Freeblade", "role": "independent_knight"},
+      {"name": "Sir Hector", "role": "legendary_freeblade"}
+    ],
+    "battleline": [
+      {"name": "Armiger Warglaive", "role": "light_knight"},
+      {"name": "Armiger Helverin", "role": "ranged_knight"}
+    ],
+    "elite": [
+      {"name": "Knight Preceptor", "role": "support_knight"},
+      {"name": "Knight Warden", "role": "all_round_knight"},
+      {"name": "Knight Gallant", "role": "melee_knight"}
+    ],
+    "fast_attack": [
+      {"name": "Armiger Warglaive", "role": "light_assault"},
+      {"name": "Armiger Helverin", "role": "light_ranged"}
+    ],
+    "heavy_support": [
+      {"name": "Knight Paladin", "role": "battle_knight"},
+      {"name": "Knight Errant", "role": "anti_tank_knight"},
+      {"name": "Knight Crusader", "role": "ranged_knight"},
+      {"name": "Knight Castellan", "role": "heavy_ranged"},
+      {"name": "Knight Valiant", "role": "heavy_assault"}
+    ],
+    "lords_of_war": [
+      {"name": "Knight Castellan", "role": "super_heavy_knight"},
+      {"name": "Knight Valiant", "role": "super_heavy_knight"},
+      {"name": "Knight Atrapos", "role": "forge_world_knight"}
+    ]
+  },
+  "Chaos Space Marines": {
+    "characters": [
+      {"name": "Chaos Lord", "role": "central_commander"},
+      {"name": "Abaddon the Despoiler", "role": "warmaster"},
+      {"name": "Dark Apostle", "role": "spiritual_leader"},
+      {"name": "Sorcerer", "role": "psyker"},
+      {"name": "Daemon Prince", "role": "daemon_commander"},
+      {"name": "Warpsmith", "role": "tech_specialist"}
+    ],
+    "battleline": [
+      {"name": "Chaos Space Marines", "role": "core_troops"},
+      {"name": "Cultists", "role": "swarm_troops", "is_swarm": true},
+      {"name": "Chaos Cultists", "role": "swarm_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Chosen", "role": "veteran_troops"},
+      {"name": "Possessed", "role": "daemon_host"},
+      {"name": "Terminators", "role": "heavy_assault"},
+      {"name": "Havocs", "role": "heavy_weapons"},
+      {"name": "Helbrutes", "role": "dreadnought"}
+    ],
+    "fast_attack": [
+      {"name": "Raptors", "role": "jump_assault"},
+      {"name": "Warp Talons", "role": "daemon_jump_assault"},
+      {"name": "Bikers", "role": "bike_troops"},
+      {"name": "Spawn", "role": "beasts"}
+    ],
+    "heavy_support": [
+      {"name": "Havocs", "role": "heavy_weapons"},
+      {"name": "Defiler", "role": "siege_engine"},
+      {"name": "Forgefiend", "role": "daemon_engine"},
+      {"name": "Maulerfiend", "role": "melee_engine"},
+      {"name": "Predator", "role": "tank"},
+      {"name": "Land Raider", "role": "heavy_transport"}
+    ],
+    "vehicles": [
+      {"name": "Chaos Rhino", "role": "transport"},
+      {"name": "Chaos Land Raider", "role": "heavy_transport"},
+      {"name": "Chaos Predator", "role": "tank"},
+      {"name": "Heldrake", "role": "aircraft"}
+    ]
+  },
+  "World Eaters": {
+    "characters": [
+      {"name": "Khârn the Betrayer", "role": "legendary_champion"},
+      {"name": "Angron", "role": "primarch_daemon"},
+      {"name": "Exalted Champion", "role": "champion"},
+      {"name": "Master of Executions", "role": "executioner"}
+    ],
+    "battleline": [
+      {"name": "Khorne Berzerkers", "role": "melee_troops"},
+      {"name": "Berzerkers", "role": "melee_troops"}
+    ],
+    "elite": [
+      {"name": "Eightbound", "role": "elite_melee"},
+      {"name": "Jakhals", "role": "beast_troops"},
+      {"name": "Terminators", "role": "heavy_assault"}
+    ],
+    "fast_attack": [
+      {"name": "Flesh Hounds", "role": "beast_troops"},
+      {"name": "Skullcrushers", "role": "cavalry"}
+    ],
+    "heavy_support": [
+      {"name": "Khorne Lord of Skulls", "role": "daemon_engine"},
+      {"name": "Defiler", "role": "siege_engine"}
+    ],
+    "vehicles": [
+      {"name": "Khorne Lord of Skulls", "role": "daemon_engine"},
+      {"name": "World Eaters Rhino", "role": "transport"}
+    ]
+  },
+  "Death Guard": {
+    "characters": [
+      {"name": "Mortarion", "role": "primarch_daemon"},
+      {"name": "Typhus", "role": "legendous_herald"},
+      {"name": "Death Guard Lord", "role": "commander"},
+      {"name": "Daemon Prince", "role": "daemon_commander"},
+      {"name": "Foul Blightspawn", "role": "special_character"},
+      {"name": "Biologus Putrifier", "role": "special_character"}
+    ],
+    "battleline": [
+      {"name": "Plague Marines", "role": "core_troops"},
+      {"name": "Poxwalkers", "role": "swarm_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Blightlord Terminators", "role": "heavy_assault"},
+      {"name": "Deathshroud", "role": "elite_guard"},
+      {"name": "Foetid Bloat-Drone", "role": "drone"},
+      {"name": "Helbrute", "role": "dreadnought"}
+    ],
+    "fast_attack": [
+      {"name": "Myphitic Blight-Haulers", "role": "support_drone"},
+      {"name": "Plagueburst Crawlers", "role": "artillery_drone"}
+    ],
+    "heavy_support": [
+      {"name": "Plagueburst Crawler", "role": "artillery"},
+      {"name": "Defiler", "role": "siege_engine"},
+      {"name": "Mortarion", "role": "primarch"}
+    ],
+    "vehicles": [
+      {"name": "Death Guard Rhino", "role": "transport"},
+      {"name": "Land Raider", "role": "heavy_transport"},
+      {"name": "Foetid Bloat-Drone", "role": "drone"}
+    ]
+  },
+  "Thousand Sons": {
+    "characters": [
+      {"name": "Magnus the Red", "role": "primarch_daemon"},
+      {"name": "Ahriman", "role": "legendary_sorcerer"},
+      {"name": "Sorcerer", "role": "psyker"},
+      {"name": "Daemon Prince", "role": "daemon_commander"},
+      {"name": "Exalted Sorcerer", "role": "elite_sorcerer"}
+    ],
+    "battleline": [
+      {"name": "Rubric Marines", "role": "core_troops"},
+      {"name": "Tzaangors", "role": "beast_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Scarab Occult Terminators", "role": "heavy_assault"},
+      {"name": "Tzaangor Enlightened", "role": "elite_beasts"},
+      {"name": "Tzaangor Shaman", "role": "psyker"},
+      {"name": "Mutalith Vortex Beast", "role": "beast"}
+    ],
+    "fast_attack": [
+      {"name": "Tzaangors", "role": "beast_troops"},
+      {"name": "Blight Drones", "role": "drone"}
+    ],
+    "heavy_support": [
+      {"name": "Heldrake", "role": "aircraft"},
+      {"name": "Defiler", "role": "siege_engine"},
+      {"name": "Mutalith Vortex Beast", "role": "support_beast"}
+    ],
+    "vehicles": [
+      {"name": "Thousand Sons Rhino", "role": "transport"},
+      {"name": "Land Raider", "role": "heavy_transport"},
+      {"name": "Heldrake", "role": "aircraft"}
+    ]
+  },
+  "Chaos Daemons": {
+    "characters": [
+      {"name": "Herald of Khorne", "role": "khorne_leader"},
+      {"name": "Herald of Tzeentch", "role": "tzeentch_leader"},
+      {"name": "Herald of Nurgle", "role": "nurgle_leader"},
+      {"name": "Herald of Slaanesh", "role": "slaanesh_leader"},
+      {"name": "Bloodthirster", "role": "khorne_greater_daemon"},
+      {"name": "Great Unclean One", "role": "nurgle_greater_daemon"},
+      {"name": "Lord of Change", "role": "tzeentch_greater_daemon"},
+      {"name": "Keeper of Secrets", "role": "slaanesh_greater_daemon"}
+    ],
+    "battleline": [
+      {"name": "Bloodletters", "role": "khorne_troops", "is_swarm": true},
+      {"name": "Pink Horrors", "role": "tzeentch_troops", "is_swarm": true},
+      {"name": "Plaguebearers", "role": "nurgle_troops", "is_swarm": true},
+      {"name": "Daemonettes", "role": "slaanesh_troops", "is_swarm": true},
+      {"name": "Blue Horrors", "role": "tzeentch_troops", "is_swarm": true},
+      {"name": "Brimstone Horrors", "role": "tzeentch_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Flesh Hounds", "role": "khorne_beasts"},
+      {"name": "Bloodcrushers", "role": "khorne_cavalry"},
+      {"name": "Flamers", "role": "tzeentch_troops"},
+      {"name": "Screamers", "role": "tzeentch_flyers"},
+      {"name": "Beasts of Nurgle", "role": "nurgle_beasts"},
+      {"name": "Fiends", "role": "slaanesh_beasts"},
+      {"name": "Seekers", "role": "slaanesh_cavalry"},
+      {"name": "Hellflayers", "role": "slaanesh_chariot"}
+    ],
+    "fast_attack": [
+      {"name": "Flesh Hounds", "role": "khorne_beasts"},
+      {"name": "Screamers", "role": "tzeentch_flyers"},
+      {"name": "Seekers", "role": "slaanesh_cavalry"}
+    ],
+    "heavy_support": [
+      {"name": "Skull Cannon", "role": "khorne_artillery"},
+      {"name": "Soul Grinder", "role": "daemon_engine"},
+      {"name": "Chariots", "role": "chariots"}
+    ],
+    "lords_of_war": [
+      {"name": "Bloodthirster", "role": "khorne_greater_daemon"},
+      {"name": "Great Unclean One", "role": "nurgle_greater_daemon"},
+      {"name": "Lord of Change", "role": "tzeentch_greater_daemon"},
+      {"name": "Keeper of Secrets", "role": "slaanesh_greater_daemon"},
+      {"name": "Soul Grinder", "role": "daemon_engine"}
+    ]
+  },
+  "Chaos Knights": {
+    "characters": [
+      {"name": "Knight Commander", "role": "central_commander"},
+      {"name": "War Dog Knight", "role": "light_knight"}
+    ],
+    "battleline": [
+      {"name": "War Dog Stalker", "role": "light_knight"},
+      {"name": "War Dog Brigand", "role": "light_knight"}
+    ],
+    "elite": [
+      {"name": "Knight Despoiler", "role": "melee_knight"},
+      {"name": "Knight Rampager", "role": "assault_knight"},
+      {"name": "Knight Abominant", "role": "heavy_knight"}
+    ],
+    "fast_attack": [
+      {"name": "War Dog Stalker", "role": "light_assault"},
+      {"name": "War Dog Brigand", "role": "light_ranged"}
+    ],
+    "heavy_support": [
+      {"name": "Knight Despoiler", "role": "melee_knight"},
+      {"name": "Knight Rampager", "role": "assault_knight"},
+      {"name": "Knight Abominant", "role": "heavy_knight"},
+      {"name": "Knight Tyrant", "role": "heavy_knight"}
+    ],
+    "lords_of_war": [
+      {"name": "Knight Despoiler", "role": "super_heavy_knight"},
+      {"name": "Knight Rampager", "role": "super_heavy_knight"},
+      {"name": "Knight Abominant", "role": "super_heavy_knight"}
+    ]
+  },
+  "Aeldari": {
+    "characters": [
+      {"name": "Farseer", "role": "central_commander"},
+      {"name": "Autarch", "role": "commander"},
+      {"name": "Phoenix Lord Asurmen", "role": "legendary_warrior"},
+      {"name": "Phoenix Lord Jain Zar", "role": "legendary_warrior"},
+      {"name": "Phoenix Lord Fuegan", "role": "legendary_warrior"},
+      {"name": "Phoenix Lord Baharroth", "role": "legendary_warrior"},
+      {"name": "Phoenix Lord Maugan Ra", "role": "legendary_warrior"},
+      {"name": "Phoenix Lord Karandras", "role": "legendary_warrior"},
+      {"name": "Yvraine", "role": "ynnari_leader"},
+      {"name": "Spiritseer", "role": "wraith_leader"},
+      {"name": "Warlock", "role": "psyker"}
+    ],
+    "battleline": [
+      {"name": "Guardian Defenders", "role": "core_troops"},
+      {"name": "Guardian Storms", "role": "assault_troops"},
+      {"name": "Dire Avengers", "role": "aspect_warriors"}
+    ],
+    "elite": [
+      {"name": "Howling Banshees", "role": "aspect_warriors"},
+      {"name": "Striking Scorpions", "role": "aspect_warriors"},
+      {"name": "Fire Dragons", "role": "aspect_warriors"},
+      {"name": "Dark Reapers", "role": "aspect_warriors"},
+      {"name": "Swooping Hawks", "role": "aspect_warriors"},
+      {"name": "Warp Spiders", "role": "aspect_warriors"},
+      {"name": "Shining Spears", "role": "aspect_warriors"},
+      {"name": "Wraithguard", "role": "wraith_troops"},
+      {"name": "Wraithblades", "role": "wraith_troops"}
+    ],
+    "fast_attack": [
+      {"name": "Windriders", "role": "jetbike_troops"},
+      {"name": "Vypers", "role": "light_vehicle"},
+      {"name": "Swooping Hawks", "role": "jump_assault"},
+      {"name": "Warp Spiders", "role": "teleport_assault"},
+      {"name": "Shining Spears", "role": "jetbike_assault"}
+    ],
+    "heavy_support": [
+      {"name": "Wraithlord", "role": "wraith_construct"},
+      {"name": "War Walker", "role": "light_walker"},
+      {"name": "Falcon", "role": "transport_tank"},
+      {"name": "Fire Prism", "role": "heavy_tank"},
+      {"name": "Night Spinner", "role": "artillery"}
+    ],
+    "vehicles": [
+      {"name": "Falcon", "role": "transport"},
+      {"name": "Wave Serpent", "role": "transport"},
+      {"name": "Fire Prism", "role": "tank"},
+      {"name": "Night Spinner", "role": "artillery"}
+    ],
+    "lords_of_war": [
+      {"name": "Wraithknight", "role": "giant_wraith"},
+      {"name": "Phoenix Lords", "role": "legendary_warriors"}
+    ]
+  },
+  "Drukhari": {
+    "characters": [
+      {"name": "Archon", "role": "kabal_commander"},
+      {"name": "Succubus", "role": "cult_commander"},
+      {"name": "Haemonculus", "role": "coven_commander"},
+      {"name": "Drazhar", "role": "legendary_assassin"},
+      {"name": "Lelith Hesperax", "role": "legendary_warrior"},
+      {"name": "Urien Rakarth", "role": "legendary_haemonculus"},
+      {"name": "Lady Malys", "role": "legendary_archon"}
+    ],
+    "battleline": [
+      {"name": "Kabalite Warriors", "role": "kabal_troops"},
+      {"name": "Wyches", "role": "cult_troops"},
+      {"name": "Wracks", "role": "coven_troops"}
+    ],
+    "elite": [
+      {"name": "Trueborn", "role": "elite_kabal"},
+      {"name": "Bloodbrides", "role": "elite_cult"},
+      {"name": "Hekatrix", "role": "cult_leader"},
+      {"name": "Grotesques", "role": "coven_monsters"},
+      {"name": "Incubi", "role": "elite_guard"},
+      {"name": "Mandrakes", "role": "stealth_troops"}
+    ],
+    "fast_attack": [
+      {"name": "Reavers", "role": "jetbike_troops"},
+      {"name": "Hellions", "role": "sky_boarders"},
+      {"name": "Beastmasters", "role": "beast_troops"},
+      {"name": "Scourges", "role": "jump_troops"}
+    ],
+    "heavy_support": [
+      {"name": "Ravager", "role": "heavy_gunship"},
+      {"name": "Talos", "role": "coven_walker"},
+      {"name": "Cronos", "role": "coven_walker"},
+      {"name": "Voidraven", "role": "bomber"}
+    ],
+    "vehicles": [
+      {"name": "Raider", "role": "transport"},
+      {"name": "Venom", "role": "light_transport"},
+      {"name": "Ravager", "role": "gunship"},
+      {"name": "Voidraven", "role": "bomber"}
+    ]
+  },
+  "Harlequins": {
+    "characters": [
+      {"name": "Solitaire", "role": "legendary_warrior"},
+      {"name": "Shadowseer", "role": "psyker"},
+      {"name": "Death Jester", "role": "specialist"},
+      {"name": "Troupe Master", "role": "commander"},
+      {"name": "The Great Harlequin", "role": "god_avatar"}
+    ],
+    "battleline": [
+      {"name": "Troupe", "role": "core_troops"}
+    ],
+    "elite": [
+      {"name": "Death Jester", "role": "specialist"},
+      {"name": "Shadowseer", "role": "psyker"},
+      {"name": "Solitaire", "role": "legendary_warrior"},
+      {"name": "Skyweavers", "role": "jetbike_troops"}
+    ],
+    "fast_attack": [
+      {"name": "Skyweavers", "role": "jetbike_assault"},
+      {"name": "Harlequin Troupe", "role": "jump_assault"}
+    ],
+    "heavy_support": [
+      {"name": "Starweavers", "role": "transport"},
+      {"name": "Voidweaver", "role": "support_vehicle"}
+    ],
+    "vehicles": [
+      {"name": "Starweaver", "role": "transport"},
+      {"name": "Voidweaver", "role": "support_vehicle"}
+    ]
+  },
+  "Necrons": {
+    "characters": [
+      {"name": "Overlord", "role": "central_commander"},
+      {"name": "Royal Warden", "role": "commander"},
+      {"name": "Lord", "role": "commander"},
+      {"name": "Cryptek Chronomancer", "role": "tech_specialist"},
+      {"name": "Cryptek Technomancer", "role": "tech_specialist"},
+      {"name": "Cryptek Psychomancer", "role": "tech_specialist"},
+      {"name": "Cryptek Plasmancer", "role": "tech_specialist"},
+      {"name": "Imotekh the Stormlord", "role": "legendary_overlord"},
+      {"name": "Trazyn the Infinite", "role": "legendary_overlord"},
+      {"name": "Anrakyr the Traveller", "role": "legendary_overlord"},
+      {"name": "Orikan the Diviner", "role": "legendary_cryptek"},
+      {"name": "Szarekh", "role": "silent_king"}
+    ],
+    "battleline": [
+      {"name": "Necron Warriors", "role": "core_troops", "is_swarm": true},
+      {"name": "Immortals", "role": "elite_troops"}
+    ],
+    "elite": [
+      {"name": "Lychguard", "role": "elite_guard"},
+      {"name": "Deathmarks", "role": "infiltration_troops"},
+      {"name": "Triarch Praetorians", "role": "jump_troops"},
+      {"name": "Flayed Ones", "role": "melee_troops"},
+      {"name": "Cryptothralls", "role": "support_troops"},
+      {"name": "Skorpekh Destroyers", "role": "heavy_assault"},
+      {"name": "Hexmark Destroyer", "role": "assassin"},
+      {"name": "Ophydian Destroyers", "role": "melee_troops"}
+    ],
+    "fast_attack": [
+      {"name": "Canoptek Scarab Swarms", "role": "swarm_troops", "is_swarm": true},
+      {"name": "Canoptek Wraiths", "role": "melee_walker"},
+      {"name": "Tomb Blades", "role": "jetbike_troops"},
+      {"name": "Triarch Stalker", "role": "support_walker"}
+    ],
+    "heavy_support": [
+      {"name": "Lokhust Heavy Destroyers", "role": "anti_tank"},
+      {"name": "Doomsday Ark", "role": "artillery"},
+      {"name": "Annihilation Barge", "role": "anti_infantry"},
+      {"name": "Canoptek Doomstalker", "role": "heavy_walker"},
+      {"name": "Canoptek Spyder", "role": "support_walker"}
+    ],
+    "vehicles": [
+      {"name": "Ghost Ark", "role": "transport"},
+      {"name": "Night Scythe", "role": "transport_aircraft"},
+      {"name": "Doom Scythe", "role": "aircraft"}
+    ],
+    "lords_of_war": [
+      {"name": "Monolith", "role": "monument"},
+      {"name": "Tesseract Vault", "role": "super_heavy"},
+      {"name": "Obelisk", "role": "anti_air"},
+      {"name": "C'tan Shard of the Nightbringer", "role": "ctan_shard"},
+      {"name": "C'tan Shard of the Deceiver", "role": "ctan_shard"},
+      {"name": "C'tan Shard of the Void Dragon", "role": "ctan_shard"},
+      {"name": "Transcendent C'tan", "role": "ctan_shard"}
+    ]
+  },
+  "Orks": {
+    "characters": [
+      {"name": "Warboss", "role": "central_commander"},
+      {"name": "Warboss in Mega Armour", "role": "armored_commander"},
+      {"name": "Big Mek", "role": "tech_specialist"},
+      {"name": "Big Mek with Shokk Attack Gun", "role": "specialist"},
+      {"name": "Weirdboy", "role": "psyker"},
+      {"name": "Painboy", "role": "medic"},
+      {"name": "Mek", "role": "tech_specialist"},
+      {"name": "Beastboss", "role": "beast_commander"},
+      {"name": "Beastboss on Squigosaur", "role": "mounted_commander"},
+      {"name": "Ghazghkull Thraka", "role": "legendary_warboss"},
+      {"name": "Makari", "role": "grot_banner"},
+      {"name": "Boss Snikrot", "role": "kommando_leader"},
+      {"name": "Zodgrod Wortsnagga", "role": "runtherd"}
+    ],
+    "battleline": [
+      {"name": "Boyz", "role": "core_troops", "is_swarm": true},
+      {"name": "Gretchin", "role": "screening_swarm", "is_swarm": true},
+      {"name": "Beast Snagga Boyz", "role": "beast_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Nobz", "role": "elite_troops"},
+      {"name": "Meganobz", "role": "heavy_armor"},
+      {"name": "Kommandos", "role": "infiltration_troops"},
+      {"name": "Tankbustas", "role": "anti_tank"},
+      {"name": "Burna Boyz", "role": "flame_troops"},
+      {"name": "Lootas", "role": "heavy_weapons"},
+      {"name": "Stormboyz", "role": "jump_assault"},
+      {"name": "Nob with WAAAGH! Banner", "role": "standard_bearer"},
+      {"name": "Flash Gitz", "role": "elite_shooters"},
+      {"name": "Painboss", "role": "medic"}
+    ],
+    "fast_attack": [
+      {"name": "Warbikers", "role": "bike_troops"},
+      {"name": "Deffkoptas", "role": "helicopter"},
+      {"name": "Squighog Boyz", "role": "cavalry"},
+      {"name": "Nob on Smasha Squig", "role": "cavalry"},
+      {"name": "Rukkatrukk Squigbuggies", "role": "buggy"},
+      {"name": "Megatrakk Scrapjets", "role": "aircraft"},
+      {"name": "Boomdakka Snazzwagons", "role": "buggy"},
+      {"name": "Kustom Boosta-Blastas", "role": "buggy"},
+      {"name": "Shokkjump Dragstas", "role": "buggy"}
+    ],
+    "heavy_support": [
+      {"name": "Battlewagon", "role": "transport_tank"},
+      {"name": "Deff Dread", "role": "dreadnought"},
+      {"name": "Killa Kans", "role": "light_walker"},
+      {"name": "Mek Gunz", "role": "artillery"},
+      {"name": "Morkanaut", "role": "giant_walker"},
+      {"name": "Gorkanaut", "role": "giant_walker"},
+      {"name": "Kill Rig", "role": "support_walker"},
+      {"name": "Hunta Rig", "role": "support_walker"}
+    ],
+    "vehicles": [
+      {"name": "Trukk", "role": "transport"},
+      {"name": "Battlewagon", "role": "heavy_transport"},
+      {"name": "Morkanaut", "role": "giant_walker"},
+      {"name": "Gorkanaut", "role": "giant_walker"}
+    ],
+    "aircraft": [
+      {"name": "Dakkajet", "role": "fighter"},
+      {"name": "Burna-Bommer", "role": "bomber"},
+      {"name": "Blitza-Bommer", "role": "bomber"},
+      {"name": "Wazbom Blastajet", "role": "support_aircraft"}
+    ],
+    "lords_of_war": [
+      {"name": "Stompa", "role": "giant_walker"},
+      {"name": "Gargant", "role": "giant_walker"},
+      {"name": "Squiggoth", "role": "giant_beast"}
+    ]
+  },
+  "T'au Empire": {
+    "characters": [
+      {"name": "Commander", "role": "central_commander"},
+      {"name": "Ethereal", "role": "spiritual_leader"},
+      {"name": "Cadre Fireblade", "role": "fire_warrior_leader"},
+      {"name": "Darkstrider", "role": "specialist"},
+      {"name": "Shadowsun", "role": "legendary_commander"},
+      {"name": "Farsight", "role": "legendary_commander"},
+      {"name": "Longstrike", "role": "tank_commander"},
+      {"name": "Aun'Va", "role": "supreme_ethereal"}
+    ],
+    "battleline": [
+      {"name": "Fire Warriors", "role": "core_troops"},
+      {"name": "Breachers", "role": "assault_troops"},
+      {"name": "Kroot Carnivores", "role": "auxiliary_troops", "is_swarm": true},
+      {"name": "Kroot Hounds", "role": "beast_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Crisis Battlesuits", "role": "battlesuit"},
+      {"name": "Commander Battlesuit", "role": "commander_suit"},
+      {"name": "Stealth Battlesuits", "role": "stealth_suit"},
+      {"name": "Ghostkeel", "role": "stealth_suit"},
+      {"name": "Pathfinders", "role": "scout_troops"},
+      {"name": "Vespid", "role": "auxiliary_troops"},
+      {"name": "Kroot Shaper", "role": "kroot_leader"}
+    ],
+    "fast_attack": [
+      {"name": "Pathfinders", "role": "scout_troops"},
+      {"name": "Piranha", "role": "light_vehicle"},
+      {"name": "Vespid", "role": "jump_troops"},
+      {"name": "Ghostkeel", "role": "stealth_suit"}
+    ],
+    "heavy_support": [
+      {"name": "Riptide", "role": "battlesuit"},
+      {"name": "Stormsurge", "role": "battlesuit"},
+      {"name": "Broadside Battlesuit", "role": "heavy_suit"},
+      {"name": "Hammerhead Gunship", "role": "tank"},
+      {"name": "Sky Ray", "role": "missile_tank"},
+      {"name": "Sniper Drone Team", "role": "snipers"}
+    ],
+    "vehicles": [
+      {"name": "Devilfish", "role": "transport"},
+      {"name": "Hammerhead Gunship", "role": "tank"},
+      {"name": "Sky Ray", "role": "missile_tank"},
+      {"name": "Piranha", "role": "light_vehicle"}
+    ],
+    "drones": [
+      {"name": "Marker Drones", "role": "support_drone"},
+      {"name": "Gun Drones", "role": "combat_drone"},
+      {"name": "Shield Drones", "role": "defense_drone"},
+      {"name": "Missile Drones", "role": "heavy_drone"}
+    ],
+    "lords_of_war": [
+      {"name": "Riptide", "role": "battlesuit"},
+      {"name": "Stormsurge", "role": "battlesuit"},
+      {"name": "KV128 Stormsurge", "role": "super_heavy_suit"}
+    ]
+  },
+  "Tyranids": {
+    "characters": [
+      {"name": "Hive Tyrant", "role": "central_commander"},
+      {"name": "Swarmlord", "role": "supreme_commander"},
+      {"name": "Neurotryant", "role": "synapse_creature"},
+      {"name": "Norn Emissary", "role": "synapse_creature"},
+      {"name": "Norn Assimilator", "role": "synapse_creature"},
+      {"name": "Old One Eye", "role": "carnifex_leader"},
+      {"name": "The Red Terror", "role": "genestealer_leader"},
+      {"name": "Deathleaper", "role": "lictor_leader"},
+      {"name": "Broodlord", "role": "genestealer_leader"}
+    ],
+    "battleline": [
+      {"name": "Termagants", "role": "ranged_troops", "is_swarm": true},
+      {"name": "Hormagaunts", "role": "melee_troops", "is_swarm": true},
+      {"name": "Gants", "role": "hybrid_troops", "is_swarm": true},
+      {"name": "Ripper Swarm", "role": "swarm_troops", "is_swarm": true}
+    ],
+    "elite": [
+      {"name": "Genestealers", "role": "elite_melee"},
+      {"name": "Warriors", "role": "synapse_troops"},
+      {"name": "Lictors", "role": "infiltration_troops"},
+      {"name": "Raveners", "role": "burrow_troops"},
+      {"name": "Zoanthropes", "role": "psyker"},
+      {"name": "Venomthropes", "role": "support_troops"},
+      {"name": "Pyrovores", "role": "flame_troops"},
+      {"name": "Biovores", "role": "artillery"},
+      {"name": "Barbgaunts", "role": "support_troops"},
+      {"name": "Neurolictor", "role": "synapse_troops"}
+    ],
+    "fast_attack": [
+      {"name": "Gargoyles", "role": "flying_troops", "is_swarm": true},
+      {"name": "Shrikes", "role": "flying_warriors"},
+      {"name": "Rippers", "role": "swarm_troops", "is_swarm": true},
+      {"name": "Hormagaunts", "role": "melee_troops", "is_swarm": true}
+    ],
+    "heavy_support": [
+      {"name": "Carnifex", "role": "heavy_assault"},
+      {"name": "Screamer-Killer", "role": "carnifex_variant"},
+      {"name": "Exocrine", "role": "bio_cannon"},
+      {"name": "Tyrannofex", "role": "heavy_biomorph"},
+      {"name": "Hive Crone", "role": "flying_monster"},
+      {"name": "Harpy", "role": "flying_monster"},
+      {"name": "Sporocyst", "role": "spore_launcher"}
+    ],
+    "monsters": [
+      {"name": "Hive Tyrant", "role": "synapse_monster"},
+      {"name": "Swarmlord", "role": "supreme_monster"},
+      {"name": "Carnifex", "role": "heavy_monster"},
+      {"name": "Tervigon", "role": "spawner"},
+      {"name": "Trygon", "role": "burrow_monster"},
+      {"name": "Mawloc", "role": "burrow_monster"},
+      {"name": "Maleceptor", "role": "psyker_monster"},
+      {"name": "Toxicrene", "role": "poison_monster"},
+      {"name": "Hierophant", "role": "bio_titan"},
+      {"name": "Hierodule", "role": "bio_titan"}
+    ],
+    "lords_of_war": [
+      {"name": "Hierophant", "role": "bio_titan"},
+      {"name": "Hierodule", "role": "bio_titan"},
+      {"name": "Dimaachaeron", "role": "bio_titan"},
+      {"name": "Barbed Hierodule", "role": "bio_titan"},
+      {"name": "Scythed Hierodule", "role": "bio_titan"}
+    ]
+  },
+  "Genestealer Cults": {
+    "characters": [
+      {"name": "Patriarch", "role": "central_commander"},
+      {"name": "Magus", "role": "psyker"},
+      {"name": "Primus", "role": "military_commander"},
+      {"name": "Nexos", "role": "specialist"},
+      {"name": "Clamavus", "role": "propagandist"},
+      {"name": "Kelermorph", "role": "legendary_gunslinger"},
+      {"name": "The Abominant", "role": "hybrid_monster"},
+      {"name": "Locus", "role": "special_character"}
+    ],
+    "battleline": [
+      {"name": "Neophyte Hybrids", "role": "core_troops", "is_swarm": true},
+      {"name": "Acolyte Hybrids", "role": "assault_troops"},
+      {"name": "Purestrain Genestealers", "role": "elite_melee"}
+    ],
+    "elite": [
+      {"name": "Aberrants", "role": "heavy_melee"},
+      {"name": "Metamorphs", "role": "hybrid_troops"},
+      {"name": "Abominant", "role": "hybrid_monster"},
+      {"name": "Jackal Alphus", "role": "special_character"},
+      {"name": "Genestealers", "role": "purestrain"}
+    ],
+    "fast_attack": [
+      {"name": "Atalan Jackals", "role": "cavalry"},
+      {"name": "Achilles Ridgerunner", "role": "light_vehicle"},
+      {"name": "Goliath Truck", "role": "transport"},
+      {"name": "Hybrid Metamorphs", "role": "jump_troops"}
+    ],
+    "heavy_support": [
+      {"name": "Goliath Rockgrinder", "role": "heavy_vehicle"},
+      {"name": "Heavy Weapon Teams", "role": "heavy_weapons"},
+      {"name": "Ridgerunner", "role": "support_vehicle"}
+    ],
+    "vehicles": [
+      {"name": "Goliath Truck", "role": "transport"},
+      {"name": "Goliath Rockgrinder", "role": "heavy_vehicle"},
+      {"name": "Achilles Ridgerunner", "role": "light_vehicle"}
+    ]
+  },
+  "Leagues of Votann": {
+    "characters": [
+      {"name": "Ûthar the Destined", "role": "central_commander"},
+      {"name": "High Kahl", "role": "supreme_commander"},
+      {"name": "Grimnyr", "role": "psyker"},
+      {"name": "Hernkyn Yaegirs", "role": "ranger_leader"},
+      {"name": "Theyn", "role": "noble_commander"}
+    ],
+    "battleline": [
+      {"name": "Hearthkyn Warriors", "role": "core_troops"},
+      {"name": "Hernkyn Pioneers", "role": "ranger_troops"},
+      {"name": "Glow-toads", "role": "support_troops"}
+    ],
+    "elite": [
+      {"name": "Cthonian Beserks", "role": "melee_troops"},
+      {"name": "Hernkyn Yaegirs", "role": "ranger_elite"},
+      {"name": "Theyn", "role": "noble_troops"},
+      {"name": "Kâhl", "role": "commander"}
+    ],
+    "fast_attack": [
+      {"name": "Hernkyn Pioneers", "role": "ranger_troops"},
+      {"name": "Sagitaur", "role": "transport"}
+    ],
+    "heavy_support": [
+      {"name": "Hekaton Land Fortress", "role": "heavy_vehicle"},
+      {"name": "Sagitaur", "role": "transport"},
+      {"name": "Ballistus Defensor", "role": "heavy_walker"},
+      {"name": "Ûthar's Cannon", "role": "artillery"}
+    ],
+    "vehicles": [
+      {"name": "Hekaton Land Fortress", "role": "heavy_transport"},
+      {"name": "Sagitaur", "role": "transport"},
+      {"name": "Ballistus Defensor", "role": "heavy_walker"}
+    ],
+    "lords_of_war": [
+      {"name": "Hekaton Land Fortress", "role": "super_heavy"},
+      {"name": "Leagues of Votann Battlewagon", "role": "heavy_vehicle"}
+    ]
+  }
+}

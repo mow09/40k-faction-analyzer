@@ -1,68 +1,72 @@
 # Warhammer 40k Faction Analyzer
 
 [![GitHub](https://img.shields.io/badge/GitHub-mow09%2F40k--faction--analyzer-blue?logo=github)](https://github.com/mow09/40k-faction-analyzer)
+[![Streamlit](https://img.shields.io/badge/Streamlit-App-red?logo=streamlit)](https://40k-faction-analyzer.streamlit.app)
+[![Python](https://img.shields.io/badge/Python-3.12+-green?logo=python)](https://www.python.org)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A modular Streamlit dashboard for comparing and analyzing Warhammer 40k faction statistics.
+> "In the grim darkness of the far future, there is only war."
 
-## Features
+Data-driven analysis for Warhammer 40k factions. Compare strengths, visualize tactics, and choose your legion for the eternal war.
 
-- **Single Faction Analysis**: View detailed stats and radar charts for individual factions
-- **Multi-Faction Comparison**: Compare up to 8 factions with overlayed radar charts
-- **All Factions Overview**: Heatmap showing all factions vs all stats
-- **Stat Relationships**: Parallel plots and scatter plots to explore stat correlations
-- **Stat Distributions**: Box plots, rankings, and histograms
-- **Background Info**: Lore, hobby, and narrative information
-- **Multiple Data Sources**: Support for core, extended, and exhaustive faction datasets
-- **Dark Theme**: Custom dark UI optimized for the 40k aesthetic
+---
 
-## Setup
+## ⚔️ Battle Station
 
-1. Ensure uv is installed and in your PATH:
-   ```bash
-   source $HOME/.local/bin/env
-   ```
+[**40k Faction Analyzer**](https://40k-faction-analyzer.streamlit.app)
 
-2. Install dependencies:
-   ```bash
-   uv sync
-   ```
+> "The Emperor protects."
 
-3. Run the app:
-   ```bash
-   uv run streamlit run app.py
-   ```
+## 🛡️ Weapons of War
 
-## Project Structure
+- **Radar Charts** - Faction DNA visualization
+- **Quick Start Guides** - Battle-ready compositions
+- **Stat Heatmaps** - Compare all factions
+- **Lore & Background** - Tactical intelligence
 
-```
-dashboard-py/
-├── data/
-│   ├── factions.json              # Core faction data (10 fields per faction)
-│   ├── factions_extended.json     # Extended data (23 fields per faction)
-│   └── factions_exhaustive.json   # Exhaustive data (40+ fields per faction)
-├── src/
-│   ├── __init__.py
-│   ├── data_loader.py             # Load and validate faction data
-│   ├── filters.py                 # Search and filter logic
-│   └── visualizations.py          # Radar charts, heatmaps, scatter plots, etc.
-├── app.py                         # Main Streamlit app
-├── pyproject.toml                # uv dependencies
-└── README.md                      # This file
+## ✨ Features
+
+- **Multi-Faction Comparison** - Compare up to 8 factions simultaneously
+- **Stat Relationships** - Explore correlations between attributes
+- **Distribution Analysis** - Box plots, rankings, and histograms
+- **Dynamic Filtering** - Search by name, archetype, or complexity
+- **Multiple Data Sources** - Core, Extended, and Exhaustive datasets
+
+## 🚀 Muster Your Forces
+
+```bash
+git clone https://github.com/mow09/40k-faction-analyzer.git
+cd 40k-faction-analyzer
+uv sync
+uv run streamlit run app.py
 ```
 
-## Adding/Updating Faction Data
+> "Death is the servant of the righteous."
 
-Edit `data/factions.json` to add or update factions. Each faction must have:
+## 📜 Factions
 
-- `name`: Faction name
-- `melee`: Melee capability (0-10)
-- `ranged`: Ranged capability (0-10)
-- `mobility`: Mobility (0-10)
-- `durability`: Durability (0-10)
-- `horde_elite`: Horde scale (0=super elite, 10=horde)
-- `psychic`: Psychic power (0-10)
-- `complexity`: Complexity level (0-10)
-- `style`: Brief description
-- `archetype`: Archetype category
+26 warbands across the galaxy:
 
-The data is validated automatically on load using Pydantic.
+- **Imperium** (11 factions) - Humanity's defenders
+- **Chaos** (5 factions) - The corrupted legions
+- **Xenos** (10 factions) - Alien civilizations
+
+## 🤝 Join the Crusade
+
+The galaxy burns. Help us document it:
+
+- Add or correct faction ratings in `data/`
+- Add missing factions to the archives
+- Improve tactical descriptions
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 📜 License
+
+MIT
+
+---
+
+> "In the end, we are all dead men. We live only as long as we are remembered."
+
+**For the Emperor.** ⚔️

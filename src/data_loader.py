@@ -16,6 +16,8 @@ class Faction(BaseModel):
     style: str
     archetype: str
     faction_group: str
+    
+    model_config = {"extra": "ignore"}
 
 
 class FactionExtended(Faction):
@@ -32,6 +34,8 @@ class FactionExtended(Faction):
     aggression: Optional[int] = Field(default=None, ge=0, le=10)
     objective_control: Optional[int] = Field(default=None, ge=0, le=10)
     skill_ceiling: Optional[int] = Field(default=None, ge=0, le=10)
+    
+    model_config = {"extra": "ignore"}
 
 
 class FactionExhaustive(FactionExtended):
@@ -50,6 +54,11 @@ class FactionExhaustive(FactionExtended):
     centerpiece_models: Optional[str] = None
     emotional_identity: Optional[str] = None
     battlefield_feel: Optional[str] = None
+    key_characters: Optional[List[str]] = None
+    unit_types: Optional[List[str]] = None
+    starter_composition: Optional[str] = None
+    
+    model_config = {"extra": "ignore"}
 
 
 def load_factions(data_path: Path = Path(__file__).parent.parent / "data" / "factions.json") -> List[Faction]:
@@ -119,14 +128,20 @@ def get_available_data_files(data_dir: Path = Path(__file__).parent.parent / "da
     
     data_files = {}
     for file_path in data_dir.glob("*.json"):
-        # Skip README files
-        if file_path.name.lower().startswith("readme"):
+        # Skip README files, units.json, and starter_guide.json (different structures)
+        if file_path.name.lower().startswith("readme") or file_path.name == "units.json" or file_path.name == "starter_guide.json":
             continue
         
         # Try to load the file to verify it's valid
         try:
             with open(file_path, "r") as f:
                 data = json.load(f)
+            
+            # Skip if data is not a list (e.g., units.json has a different structure)
+            if not isinstance(data, list):
+                display_name = file_path.stem.replace("_", " ").title() + " (could not load)"
+                data_files[display_name] = str(file_path)
+                continue
             
             # Try to validate with each model
             can_load = False
@@ -135,7 +150,7 @@ def get_available_data_files(data_dir: Path = Path(__file__).parent.parent / "da
                     [model_class(**faction) for faction in data]
                     can_load = True
                     break
-                except ValidationError:
+                except (ValidationError, TypeError):
                     continue
             
             # Create display name from filename
@@ -184,8 +199,8 @@ def load_all_data_files(data_dir: Path = Path(__file__).parent.parent / "data") 
     
     all_data = {}
     for file_path in data_dir.glob("*.json"):
-        # Skip README files
-        if file_path.name.lower().startswith("readme"):
+        # Skip README files, units.json, and starter_guide.json (different structures)
+        if file_path.name.lower().startswith("readme") or file_path.name == "units.json" or file_path.name == "starter_guide.json":
             continue
         
         try:
@@ -197,3 +212,20 @@ def load_all_data_files(data_dir: Path = Path(__file__).parent.parent / "data") 
             continue
     
     return all_data
+
+
+def load_starter_guide(data_dir: Path = Path(__file__).parent.parent / "data") -> Dict[str, Dict]:
+    """Load starter guide data from starter_guide.json.
+    
+    Returns a dict mapping faction names to their starter guide data.
+    """
+    starter_guide_path = data_dir / "starter_guide.json"
+    
+    if not starter_guide_path.exists():
+        return {}
+    
+    try:
+        with open(starter_guide_path, "r") as f:
+            return json.load(f)
+    except (json.JSONDecodeError, IOError):
+        return {}

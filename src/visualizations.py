@@ -67,6 +67,16 @@ def create_comparison_radar(faction1: Union[Faction, FactionExtended, FactionExh
     
     categories = [stat.replace("_", " ").title() for stat in stats]
     
+    # Build hover data - for each stat and value, list all factions at that value
+    hover_data = {}
+    for stat in stats:
+        hover_data[stat] = {}
+        for faction in [faction1, faction2]:
+            value = get_stat_value(faction, stat)
+            if value not in hover_data[stat]:
+                hover_data[stat][value] = []
+            hover_data[stat][value].append(faction.name)
+    
     # Convert hex to rgba for fill colors
     def hex_to_rgba(hex_color: str, alpha: float) -> str:
         hex_color = hex_color.lstrip('#')
@@ -76,23 +86,49 @@ def create_comparison_radar(faction1: Union[Faction, FactionExtended, FactionExh
     fig = go.Figure()
     
     # Faction 1
+    hover_text1 = []
+    for stat in stats:
+        value = get_stat_value(faction1, stat)
+        factions_at_value = hover_data[stat][value]
+        factions_list = "<br>".join([f"• {f}" for f in factions_at_value])
+        stat_label = stat.replace("_", " ").title()
+        hover_text1.append(f"<b>{stat_label}: {value}</b><br><br>Factions at this value:<br>{factions_list}")
+    
     fig.add_trace(go.Scatterpolar(
         r=[get_stat_value(faction1, stat) for stat in stats],
         theta=categories,
         fill='toself',
         name=faction1.name,
         line_color="#71717a",
-        fillcolor=hex_to_rgba("#71717a", 0.25)
+        fillcolor=hex_to_rgba("#71717a", 0.1),
+        text=hover_text1,
+        hoverinfo="text",
+        mode='lines+markers',
+        marker=dict(size=8, color="#71717a"),
+        hoveron='points'
     ))
     
     # Faction 2
+    hover_text2 = []
+    for stat in stats:
+        value = get_stat_value(faction2, stat)
+        factions_at_value = hover_data[stat][value]
+        factions_list = "<br>".join([f"• {f}" for f in factions_at_value])
+        stat_label = stat.replace("_", " ").title()
+        hover_text2.append(f"<b>{stat_label}: {value}</b><br><br>Factions at this value:<br>{factions_list}")
+    
     fig.add_trace(go.Scatterpolar(
         r=[get_stat_value(faction2, stat) for stat in stats],
         theta=categories,
         fill='toself',
         name=faction2.name,
         line_color="#a855f7",
-        fillcolor=hex_to_rgba("#a855f7", 0.25)
+        fillcolor=hex_to_rgba("#a855f7", 0.1),
+        text=hover_text2,
+        hoverinfo="text",
+        mode='lines+markers',
+        marker=dict(size=8, color="#a855f7"),
+        hoveron='points'
     ))
     
     fig.update_layout(
@@ -147,17 +183,20 @@ def create_multi_comparison_radar(factions: List[Union[Faction, FactionExtended,
                 hover_data[stat][value] = []
             hover_data[stat][value].append(faction.name)
     
+    # Sort factions by average stat value (largest first) so smaller factions are drawn on top
+    factions_sorted = sorted(factions, key=lambda f: sum(get_stat_value(f, stat) for stat in stats) / len(stats), reverse=True)
+    
     fig = go.Figure()
     
     # Add a trace for each faction
-    for i, faction in enumerate(factions):
+    for i, faction in enumerate(factions_sorted):
         color = color_palette[i % len(color_palette)]
-        # Convert hex to rgba for fill
+        # Convert hex to rgba for fill - very low opacity to minimize blocking
         hex_color = color.lstrip('#')
         rgb = tuple(int(hex_color[j:j+2], 16) for j in (0, 2, 4))
-        fill_color = f"rgba({rgb[0]}, {rgb[1]}, {rgb[2]}, 0.25)"
+        fill_color = f"rgba({rgb[0]}, {rgb[1]}, {rgb[2]}, 0.1)"
         
-        # Build custom hover text for each point
+        # Build custom hover text for each point - show all factions at that value
         hover_text = []
         for stat in stats:
             value = get_stat_value(faction, stat)
@@ -174,7 +213,10 @@ def create_multi_comparison_radar(factions: List[Union[Faction, FactionExtended,
             line_color=color,
             fillcolor=fill_color,
             text=hover_text,
-            hoverinfo="text"
+            hoverinfo="text",
+            mode='lines+markers',
+            marker=dict(size=8, color=color),
+            hoveron='points'
         ))
     
     fig.update_layout(
@@ -203,7 +245,8 @@ def create_multi_comparison_radar(factions: List[Union[Faction, FactionExtended,
         margin=dict(l=0, r=0, t=20, b=80),
         height=800,
         paper_bgcolor="rgba(0,0,0,0)",
-        font=dict(color="#a1a1aa")
+        font=dict(color="#a1a1aa"),
+        hovermode="closest"
     )
     
     return fig

@@ -38,7 +38,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Methodical"
+    "battlefield_feel": "Methodical",
+    "key_characters": ["Captain", "Chaplain", "Librarian", "Lieutenant"],
+    "unit_types": ["Power Armor", "Terminators", "Vehicles", "Dreadnoughts"],
+    "starter_composition": "1 Captain, 1 Intercessor Squad (10 models)"
   },
   {
     "name": "Black Templars",
@@ -79,7 +82,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Zealotry",
-    "battlefield_feel": "Relentless"
+    "battlefield_feel": "Relentless",
+    "key_characters": ["High Marshal Helbrecht", "Castellan", "Emperor's Champion", "Chaplain"],
+    "unit_types": ["Power Armor", "Terminators", "Bikes", "Land Speeders"],
+    "starter_composition": "1 Castellan, 1 Emperor's Champion, 10 Crusader Squad"
   },
   {
     "name": "Blood Angels",
@@ -120,7 +126,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Zealotry",
-    "battlefield_feel": "Relentless"
+    "battlefield_feel": "Relentless",
+    "key_characters": ["Dante", "Captain", "Sanguinary Priest", "Chaplain", "Librarian"],
+    "unit_types": ["Power Armor", "Jump Packs", "Terminators", "Vehicles"],
+    "starter_composition": "1 Captain, 1 Sanguinary Priest, 10 Assault Intercessors"
   },
   {
     "name": "Dark Angels",
@@ -161,7 +170,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Methodical"
+    "battlefield_feel": "Methodical",
+    "key_characters": ["Azrael", "Belial", "Sammael", "Ezekiel", "Asmodai"],
+    "unit_types": ["Power Armor", "Terminators", "Bikes", "Land Speeders"],
+    "starter_composition": "1 Azrael, 10 Intercessors, 5 Deathwing Terminators"
   },
   {
     "name": "Space Wolves",
@@ -202,7 +214,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Brutality",
-    "battlefield_feel": "Relentless"
+    "battlefield_feel": "Relentless",
+    "key_characters": ["Logan Grimnar", "Wolf Lord", "Rune Priest", "Wolf Priest", "Iron Priest"],
+    "unit_types": ["Power Armor", "Terminators", "Bikes", "Wulfen"],
+    "starter_composition": "1 Wolf Lord, 10 Grey Hunters, 5 Wolf Guard"
   },
   {
     "name": "Grey Knights",
@@ -243,7 +258,10 @@
     "conversion_potential": "Limited",
     "centerpiece_models": "Characters",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Surgical"
+    "battlefield_feel": "Surgical",
+    "key_characters": ["Grand Master", "Brother Captain", "Brotherhood Champion", "Librarian"],
+    "unit_types": ["Power Armor", "Terminators", "Dreadnoughts", "Nemesis Dreadknights"],
+    "starter_composition": "1 Brother Captain, 10 Strike Squad, 1 Nemesis Dreadknight"
   },
   {
     "name": "Adeptus Custodes",
@@ -284,7 +302,10 @@
     "conversion_potential": "Limited",
     "centerpiece_models": "Characters",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Oppressive"
+    "battlefield_feel": "Oppressive",
+    "key_characters": ["Shield-Captain", "Captain-General", "Trajann Valoris", "Vexillus Praetor"],
+    "unit_types": ["Power Armor", "Terminators", "Jetbikes", "Grav-Tanks"],
+    "starter_composition": "1 Shield-Captain, 10 Custodian Guard, 3 Vertus Praetors"
   },
   {
     "name": "Astra Militarum",
@@ -325,7 +346,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Methodical"
+    "battlefield_feel": "Methodical",
+    "key_characters": ["Company Commander", "Lord Castellan Creed", "Commissar", "Primaris Psyker", "Tech-Priest Enginseer"],
+    "unit_types": ["Infantry", "Tanks", "Artillery", "Ogryns", "Sentinels"],
+    "starter_composition": "1 Company Commander, 20 Guardsmen, 1 Leman Russ Tank"
   },
   {
     "name": "Adeptus Mechanicus",
@@ -366,7 +390,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Methodical"
+    "battlefield_feel": "Methodical",
+    "key_characters": ["Tech-Priest Dominus", "Belisarius Cawl", "Datasmith", "Enginseer"],
+    "unit_types": ["Skitarii", "Walkers", "Drones", "Aircraft"],
+    "starter_composition": "1 Tech-Priest Dominus, 20 Skitarii Rangers, 1 Onager Dunecrawler"
   },
   {
     "name": "Sisters of Battle",
@@ -407,7 +434,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Zealotry",
-    "battlefield_feel": "Relentless"
+    "battlefield_feel": "Relentless",
+    "key_characters": ["Canoness", "Saint Celestine", "Mistress of Repentance", "Hospitalier"],
+    "unit_types": ["Power Armor", "Jump Packs", "Walkers", "Vehicles"],
+    "starter_composition": "1 Canoness, 10 Battle Sisters, 5 Seraphim"
   },
   {
     "name": "Imperial Knights",
@@ -448,7 +478,10 @@
     "conversion_potential": "Limited",
     "centerpiece_models": "Titans",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Oppressive"
+    "battlefield_feel": "Oppressive",
+    "key_characters": ["Knight Commander", "Freeblade", "Sir Hector"],
+    "unit_types": ["Armigers", "Questoris Knights", "Dominus Knights"],
+    "starter_composition": "1 Knight Commander, 2 Armiger Warglaives"
   },
   {
     "name": "Chaos Space Marines",
@@ -489,7 +522,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Cunning",
-    "battlefield_feel": "Chaotic"
+    "battlefield_feel": "Chaotic",
+    "key_characters": ["Chaos Lord", "Abaddon the Despoiler", "Dark Apostle", "Sorcerer", "Daemon Prince"],
+    "unit_types": ["Power Armor", "Terminators", "Cultists", "Daemon Engines"],
+    "starter_composition": "1 Chaos Lord, 10 Chaos Space Marines, 20 Cultists"
   },
   {
     "name": "World Eaters",
@@ -530,7 +566,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Madness",
-    "battlefield_feel": "Relentless"
+    "battlefield_feel": "Relentless",
+    "key_characters": ["Khârn the Betrayer", "Angron", "Exalted Champion", "Master of Executions"],
+    "unit_types": ["Berzerkers", "Jakhals", "Terminators", "Flesh Hounds"],
+    "starter_composition": "1 Khârn the Betrayer, 10 Khorne Berzerkers, 5 Eightbound"
   },
   {
     "name": "Death Guard",
@@ -571,7 +610,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Oppressive"
+    "battlefield_feel": "Oppressive",
+    "key_characters": ["Mortarion", "Typhus", "Death Guard Lord", "Daemon Prince"],
+    "unit_types": ["Plague Marines", "Poxwalkers", "Terminators", "Bloat-Drones"],
+    "starter_composition": "1 Typhus, 10 Plague Marines, 20 Poxwalkers"
   },
   {
     "name": "Thousand Sons",
@@ -612,7 +654,10 @@
     "conversion_potential": "Limited",
     "centerpiece_models": "Characters",
     "emotional_identity": "Cunning",
-    "battlefield_feel": "Surgical"
+    "battlefield_feel": "Surgical",
+    "key_characters": ["Magnus the Red", "Ahriman", "Sorcerer", "Daemon Prince", "Exalted Sorcerer"],
+    "unit_types": ["Rubric Marines", "Tzaangors", "Terminators", "Mutaliths"],
+    "starter_composition": "1 Ahriman, 10 Rubric Marines, 10 Tzaangors"
   },
   {
     "name": "Chaos Daemons",
@@ -653,7 +698,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Monsters",
     "emotional_identity": "Madness",
-    "battlefield_feel": "Chaotic"
+    "battlefield_feel": "Chaotic",
+    "key_characters": ["Herald of Khorne", "Herald of Tzeentch", "Herald of Nurgle", "Herald of Slaanesh", "Bloodthirster"],
+    "unit_types": ["Bloodletters", "Pink Horrors", "Plaguebearers", "Daemonettes", "Greater Daemons"],
+    "starter_composition": "1 Herald of Khorne, 20 Bloodletters, 10 Flesh Hounds"
   },
   {
     "name": "Chaos Knights",
@@ -694,7 +742,10 @@
     "conversion_potential": "Limited",
     "centerpiece_models": "Titans",
     "emotional_identity": "Fear",
-    "battlefield_feel": "Oppressive"
+    "battlefield_feel": "Oppressive",
+    "key_characters": ["Knight Commander", "War Dog Knight"],
+    "unit_types": ["War Dogs", "Despoiler Knights", "Rampager Knights", "Abominant Knights"],
+    "starter_composition": "1 Knight Commander, 2 War Dog Stalkers"
   },
   {
     "name": "Aeldari",
@@ -735,7 +786,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Characters",
     "emotional_identity": "Cunning",
-    "battlefield_feel": "Surgical"
+    "battlefield_feel": "Surgical",
+    "key_characters": ["Farseer", "Autarch", "Phoenix Lords", "Spiritseer", "Warlock"],
+    "unit_types": ["Aspect Warriors", "Wraith Constructs", "Guardians", "Jetbikes"],
+    "starter_composition": "1 Farseer, 10 Dire Avengers, 5 Rangers"
   },
   {
     "name": "Drukhari",
@@ -776,7 +830,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Cruelty",
-    "battlefield_feel": "Surgical"
+    "battlefield_feel": "Surgical",
+    "key_characters": ["Archon", "Succubus", "Haemonculus", "Drazhar", "Lelith Hesperax"],
+    "unit_types": ["Kabalites", "Wyches", "Wracks", "Reavers", "Ravagers"],
+    "starter_composition": "1 Archon, 10 Kabalite Warriors, 5 Reavers"
   },
   {
     "name": "Harlequins",
@@ -817,7 +874,10 @@
     "conversion_potential": "Limited",
     "centerpiece_models": "Characters",
     "emotional_identity": "Cunning",
-    "battlefield_feel": "Surgical"
+    "battlefield_feel": "Surgical",
+    "key_characters": ["Solitaire", "Shadowseer", "Death Jester", "Troupe Master"],
+    "unit_types": ["Troupes", "Skyweavers", "Starweavers", "Voidweavers"],
+    "starter_composition": "1 Troupe Master, 10 Troupe, 1 Starweaver"
   },
   {
     "name": "Necrons",
@@ -858,7 +918,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Relentless"
+    "battlefield_feel": "Relentless",
+    "key_characters": ["Overlord", "Royal Warden", "Cryptek Chronomancer", "Cryptek Technomancer"],
+    "unit_types": ["Warriors", "Immortals", "Destroyers", "Monoliths"],
+    "starter_composition": "1 Overlord, 20 Warriors, 1 Cryptek"
   },
   {
     "name": "Orks",
@@ -899,7 +962,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Brutality",
-    "battlefield_feel": "Chaotic"
+    "battlefield_feel": "Chaotic",
+    "key_characters": ["Warboss", "Weirdboy", "Big Mek", "Ghazghkull Thraka"],
+    "unit_types": ["Boyz", "Gretchin", "Nobz", "Meganobz", "Vehicles"],
+    "starter_composition": "1 Warboss, 20 Boyz, 10 Gretchin"
   },
   {
     "name": "T'au Empire",
@@ -940,7 +1006,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Methodical"
+    "battlefield_feel": "Methodical",
+    "key_characters": ["Commander", "Ethereal", "Cadre Fireblade", "Darkstrider"],
+    "unit_types": ["Fire Warriors", "Kroot", "Battlesuits", "Vehicles", "Drones"],
+    "starter_composition": "1 Commander, 20 Fire Warriors, 1 Crisis Battlesuit"
   },
   {
     "name": "Tyranids",
@@ -981,7 +1050,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "Monsters",
     "emotional_identity": "Fear",
-    "battlefield_feel": "Overwhelming"
+    "battlefield_feel": "Overwhelming",
+    "key_characters": ["Hive Tyrant", "Neurotyrant", "Broodlord", "Prime"],
+    "unit_types": ["Gaunts", "Genestealers", "Warriors", "Carnifexes", "Monsters"],
+    "starter_composition": "1 Neurotyrant, 20 Termagants, 10 Hormagaunts"
   },
   {
     "name": "Genestealer Cults",
@@ -1022,7 +1094,10 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Madness",
-    "battlefield_feel": "Chaotic"
+    "battlefield_feel": "Chaotic",
+    "key_characters": ["Patriarch", "Magus", "Primus", "Acolyte Hybrids"],
+    "unit_types": ["Acolytes", "Neophytes", "Genestealers", "Aberrants", "Goliaths"],
+    "starter_composition": "1 Patriarch, 20 Acolyte Hybrids, 10 Neophyte Hybrids"
   },
   {
     "name": "Leagues of Votann",
@@ -1063,6 +1138,9 @@
     "conversion_potential": "Kitbash-friendly",
     "centerpiece_models": "None",
     "emotional_identity": "Discipline",
-    "battlefield_feel": "Methodical"
+    "battlefield_feel": "Methodical",
+    "key_characters": ["High King", "Kâhl", "Hearthkyn", "Grimnyr"],
+    "unit_types": ["Hearthkyn", "Kâhl", "Hernkyn", "Brôkhyr"],
+    "starter_composition": "1 High King, 20 Hearthkyn Warriors, 1 Hernkyn Yl"
   }
 ]

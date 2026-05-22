@@ -1,6 +1,6 @@
 import streamlit as st
 from pathlib import Path
-from src.data_loader import load_factions, load_factions_extended, load_factions_exhaustive, get_archetypes, get_complexity_levels, get_numeric_fields, get_available_data_files, load_factions_from_file, load_all_data_files
+from src.data_loader import load_factions, load_factions_extended, load_factions_exhaustive, get_archetypes, get_complexity_levels, get_numeric_fields, get_available_data_files, load_factions_from_file, load_all_data_files, load_starter_guide
 from src.filters import filter_factions
 from src.visualizations import create_radar_chart, create_comparison_radar, create_multi_comparison_radar, create_progress_bar, create_heatmap, create_parallel_coordinates, create_scatter_plot, create_scatter_matrix, create_box_plot, create_ranking_bar_chart, create_distribution_histograms
 
@@ -32,20 +32,21 @@ st.markdown("""
     
     /* Buttons */
     .stButton > button {
-        background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%);
+        background: linear-gradient(135deg, #3f3f46 0%, #27272a 100%);
         color: white;
-        border: none;
+        border: 1px solid #52525b;
         border-radius: 0.75rem;
         padding: 0.6rem 1.2rem;
         font-weight: 500;
-        transition: all 0.3s ease;
+        transition: all 0.2s ease;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
     }
     
     .stButton > button:hover {
-        background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
-        transform: translateY(-2px);
-        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+        background: linear-gradient(135deg, #52525b 0%, #3f3f46 100%);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        border-color: #71717a;
     }
     
     /* Selectbox */
@@ -88,8 +89,9 @@ st.markdown("""
     }
     
     .stTabs [aria-selected="true"] {
-        background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%);
+        background: linear-gradient(135deg, #52525b 0%, #3f3f46 100%);
         color: white;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
     }
     
     /* Expander */
@@ -97,6 +99,11 @@ st.markdown("""
         background-color: #18181b;
         border-radius: 0.5rem;
         border: 1px solid #27272a;
+        transition: all 0.2s ease;
+    }
+    
+    .streamlit-expanderHeader:hover {
+        border-color: #3f3f46;
     }
     
     /* Info box */
@@ -172,6 +179,9 @@ factions = get_data()
 archetypes = get_archetypes(factions)
 complexity_levels = get_complexity_levels()
 
+# Load starter guide data
+starter_guide = load_starter_guide()
+
 # Get numeric fields dynamically
 if factions:
     numeric_fields = get_numeric_fields(factions[0])
@@ -187,7 +197,7 @@ if "selected_stats" not in st.session_state or st.session_state.get("data_source
 # Header
 st.markdown("""
 <div style="text-align: center; padding: 2rem 0;">
-    <h1 style="margin: 0; font-size: 3rem; background: linear-gradient(135deg, #ef4444 0%, #dc2626 50%, #991b1b 100%); 
+    <h1 style="margin: 0; font-size: 3rem; background: linear-gradient(135deg, #f4f4f5 0%, #a1a1aa 50%, #71717a 100%); 
                -webkit-background-clip: text; -webkit-text-fill-color: transparent; 
                background-clip: text; font-weight: 700;">
         ⚔️ Warhammer 40k
@@ -372,6 +382,24 @@ with tab1:
         with col1:
             st.markdown(f"### 🎭 Factions ({len(filtered_factions)})")
             
+            # Faction group legend
+            st.markdown("""
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; font-size: 0.75rem;">
+                <span style="display: flex; align-items: center; gap: 0.25rem;">
+                    <span style="width: 12px; height: 12px; background-color: #1e40af; border-radius: 50%;"></span>
+                    <span style="color: #a1a1aa;">Imperium</span>
+                </span>
+                <span style="display: flex; align-items: center; gap: 0.25rem;">
+                    <span style="width: 12px; height: 12px; background-color: #dc2626; border-radius: 50%;"></span>
+                    <span style="color: #a1a1aa;">Chaos</span>
+                </span>
+                <span style="display: flex; align-items: center; gap: 0.25rem;">
+                    <span style="width: 12px; height: 12px; background-color: #065f46; border-radius: 50%;"></span>
+                    <span style="color: #a1a1aa;">Xenos</span>
+                </span>
+            </div>
+            """, unsafe_allow_html=True)
+            
             for faction in filtered_factions:
                 # Get faction group color
                 group_colors = {
@@ -384,7 +412,8 @@ with tab1:
                 # Display faction info
                 st.markdown(f"""
                 <div style="background: linear-gradient(135deg, #18181b 0%, #0c0c0e 100%); 
-                            border-left: 4px solid {group_color}; border-radius: 0.5rem; padding: 0.75rem; margin-bottom: 0.5rem;">
+                            border-left: 4px solid {group_color}; border-radius: 0.5rem; padding: 0.75rem; margin-bottom: 0.5rem;
+                            transition: all 0.2s ease; cursor: pointer;">
                     <div style="color: #f4f4f5; font-weight: 600; font-size: 0.95rem;">{faction.name}</div>
                     <div style="color: #71717a; font-size: 0.75rem;">{faction.archetype}</div>
                 </div>
@@ -407,8 +436,9 @@ with tab1:
                 
                 # Faction details hero card
                 st.markdown(f"""
-                <div style="background: linear-gradient(135deg, {group_color}22 0%, {group_color}11 100%); 
-                            border: 2px solid {group_color}; border-radius: 0.75rem; padding: 2rem; margin-bottom: 1.5rem;">
+                <div style="background: linear-gradient(135deg, {group_color}15 0%, {group_color}08 100%); 
+                            border: 2px solid {group_color}; border-radius: 0.75rem; padding: 2rem; margin-bottom: 1.5rem;
+                            box-shadow: 0 4px 20px {group_color}20;">
                     <h2 style="margin: 0; color: #f4f4f5; font-size: 2rem;">{faction.name}</h2>
                     <p style="margin: 0.5rem 0 0 0; color: #a1a1aa; font-size: 1.1rem;">{faction.style}</p>
                     <div style="margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -446,6 +476,51 @@ with tab1:
                 
                 st.markdown("---")
                 
+                # Quick Start Guide
+                st.markdown("### 🚀 Quick Start Guide")
+                
+                # Get starter guide data for this faction
+                faction_starter_data = starter_guide.get(faction.name, {})
+                
+                if faction_starter_data:
+                    # Key Characters
+                    if 'key_characters' in faction_starter_data and faction_starter_data['key_characters']:
+                        st.markdown("**Key Characters**")
+                        chars_html = " ".join([
+                            f'<span style="background-color: #27272a; color: #f4f4f5; padding: 0.25rem 0.75rem; '
+                            f'border-radius: 9999px; font-size: 0.875rem; margin-right: 0.5rem; margin-bottom: 0.5rem; '
+                            f'display: inline-block;">🎖️ {char}</span>'
+                            for char in faction_starter_data['key_characters']
+                        ])
+                        st.markdown(f"<div style='margin-bottom: 1rem;'>{chars_html}</div>", unsafe_allow_html=True)
+                    
+                    # Unit Types
+                    if 'unit_types' in faction_starter_data and faction_starter_data['unit_types']:
+                        st.markdown("**Unit Types**")
+                        types_html = " ".join([
+                            f'<span style="background-color: #3f3f46; color: #d4d4d8; padding: 0.25rem 0.75rem; '
+                            f'border-radius: 9999px; font-size: 0.875rem; margin-right: 0.5rem; margin-bottom: 0.5rem; '
+                            f'display: inline-block;">⚔️ {unit_type}</span>'
+                            for unit_type in faction_starter_data['unit_types']
+                        ])
+                        st.markdown(f"<div style='margin-bottom: 1rem;'>{types_html}</div>", unsafe_allow_html=True)
+                    
+                    # Starter Composition
+                    if 'starter_composition' in faction_starter_data and faction_starter_data['starter_composition']:
+                        st.markdown("**Starter Composition**")
+                        st.markdown(f"""
+                        <div style="background: linear-gradient(135deg, #27272a 0%, #18181b 100%); 
+                                    padding: 1.5rem; border-radius: 0.75rem; border: 1px solid #3f3f46; margin-bottom: 1rem;">
+                            <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.5rem;">Recommended Starting Army</div>
+                            <div style="color: #f4f4f5; font-size: 1.1rem; font-weight: 600;">📦 {faction_starter_data['starter_composition']}</div>
+                        </div>
+                        """, unsafe_allow_html=True)
+                    
+                else:
+                    st.info("Quick Start Guide data not available for this faction.")
+                
+                st.markdown("---")
+                
                 # Comparison
                 st.markdown("### Compare with another faction")
                 other_factions = [f for f in factions if f.name != faction.name]
@@ -466,6 +541,75 @@ with tab1:
                         st.warning("At least 1 stat must be selected to view comparison radar")
                     else:
                         st.warning("Select at least 3 stats to view comparison radar")
+                    
+                    st.markdown("---")
+                    
+                    # Side-by-side Quick Start Guide comparison
+                    st.markdown("### 🚀 Quick Start Comparison")
+                    
+                    # Get starter guide data for both factions
+                    faction_starter_data = starter_guide.get(faction.name, {})
+                    compare_starter_data = starter_guide.get(compare_faction.name, {})
+                    
+                    col_a, col_b = st.columns(2)
+                    
+                    with col_a:
+                        st.markdown(f"**{faction.name}**")
+                        if 'key_characters' in faction_starter_data and faction_starter_data['key_characters']:
+                            chars_html = " ".join([
+                                f'<span style="background-color: #27272a; color: #f4f4f5; padding: 0.25rem 0.75rem; '
+                                f'border-radius: 9999px; font-size: 0.8rem; margin-right: 0.25rem; margin-bottom: 0.25rem; '
+                                f'display: inline-block;">🎖️ {char}</span>'
+                                for char in faction_starter_data['key_characters']
+                            ])
+                            st.markdown(f"<div style='margin-bottom: 0.5rem;'>{chars_html}</div>", unsafe_allow_html=True)
+                        
+                        if 'unit_types' in faction_starter_data and faction_starter_data['unit_types']:
+                            types_html = " ".join([
+                                f'<span style="background-color: #3f3f46; color: #d4d4d8; padding: 0.25rem 0.75rem; '
+                                f'border-radius: 9999px; font-size: 0.8rem; margin-right: 0.25rem; margin-bottom: 0.25rem; '
+                                f'display: inline-block;">⚔️ {unit_type}</span>'
+                                for unit_type in faction_starter_data['unit_types']
+                            ])
+                            st.markdown(f"<div style='margin-bottom: 0.5rem;'>{types_html}</div>", unsafe_allow_html=True)
+                        
+                        if 'starter_composition' in faction_starter_data and faction_starter_data['starter_composition']:
+                            st.markdown(f"""
+                            <div style="background: linear-gradient(135deg, #27272a 0%, #18181b 100%); 
+                                        padding: 1rem; border-radius: 0.5rem; border: 1px solid #3f3f46;">
+                                <div style="color: #a1a1aa; font-size: 0.75rem; margin-bottom: 0.25rem;">Starter</div>
+                                <div style="color: #f4f4f5; font-size: 0.9rem;">📦 {faction_starter_data['starter_composition']}</div>
+                            </div>
+                            """, unsafe_allow_html=True)
+                    
+                    with col_b:
+                        st.markdown(f"**{compare_faction.name}**")
+                        if 'key_characters' in compare_starter_data and compare_starter_data['key_characters']:
+                            chars_html = " ".join([
+                                f'<span style="background-color: #27272a; color: #f4f4f5; padding: 0.25rem 0.75rem; '
+                                f'border-radius: 9999px; font-size: 0.8rem; margin-right: 0.25rem; margin-bottom: 0.25rem; '
+                                f'display: inline-block;">🎖️ {char}</span>'
+                                for char in compare_starter_data['key_characters']
+                            ])
+                            st.markdown(f"<div style='margin-bottom: 0.5rem;'>{chars_html}</div>", unsafe_allow_html=True)
+                        
+                        if 'unit_types' in compare_starter_data and compare_starter_data['unit_types']:
+                            types_html = " ".join([
+                                f'<span style="background-color: #3f3f46; color: #d4d4d8; padding: 0.25rem 0.75rem; '
+                                f'border-radius: 9999px; font-size: 0.8rem; margin-right: 0.25rem; margin-bottom: 0.25rem; '
+                                f'display: inline-block;">⚔️ {unit_type}</span>'
+                                for unit_type in compare_starter_data['unit_types']
+                            ])
+                            st.markdown(f"<div style='margin-bottom: 0.5rem;'>{types_html}</div>", unsafe_allow_html=True)
+                        
+                        if 'starter_composition' in compare_starter_data and compare_starter_data['starter_composition']:
+                            st.markdown(f"""
+                            <div style="background: linear-gradient(135deg, #27272a 0%, #18181b 100%); 
+                                        padding: 1rem; border-radius: 0.5rem; border: 1px solid #3f3f46;">
+                                <div style="color: #a1a1aa; font-size: 0.75rem; margin-bottom: 0.25rem;">Starter</div>
+                                <div style="color: #f4f4f5; font-size: 0.9rem;">📦 {compare_starter_data['starter_composition']}</div>
+                            </div>
+                            """, unsafe_allow_html=True)
             else:
                 st.markdown("### Select a faction")
                 st.markdown("Choose a faction from the list to view its detailed statistics")
@@ -517,7 +661,7 @@ with tab2:
                 if display_stats and len(display_stats) >= 3:
                     st.markdown("### Comparison Radar")
                     fig = create_multi_comparison_radar(compare_factions, display_stats)
-                    st.plotly_chart(fig, use_container_width=True, key="multi_comparison")
+                    st.plotly_chart(fig, use_container_width=True, key=f"multi_comparison_{','.join(selected_faction_names)}")
                 elif not display_stats:
                     st.warning("At least 1 stat must be selected to view comparison radar")
                 else:
@@ -731,20 +875,90 @@ with tab6:
                         # Display all string fields in organized cards
                         st.markdown("### 📋 Detailed Information")
                         
+                        # Special fields with custom formatting - handle list types specially
                         for field, sources in sorted(all_string_fields.items()):
                             label = field.replace("_", " ").title()
                             
                             # If same value in all files, show once
                             values = [v for _, v in sources]
                             if len(set(values)) == 1:
-                                st.markdown(f"""
-                                <div style="background-color: #18181b; padding: 1rem; border-radius: 0.5rem; 
-                                            border: 1px solid #27272a; margin-bottom: 0.75rem;">
-                                    <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.25rem; 
-                                               font-weight: 600;">{label}</div>
-                                    <div style="color: #f4f4f5;">{values[0]}</div>
-                                </div>
-                                """, unsafe_allow_html=True)
+                                value = values[0]
+                                
+                                # Special formatting for new fields
+                                if field == 'key_characters':
+                                    # Check if value is a list (from FactionExhaustive)
+                                    if isinstance(value, list):
+                                        chars_html = " ".join([
+                                            f'<span style="background-color: #27272a; color: #f4f4f5; padding: 0.25rem 0.75rem; '
+                                            f'border-radius: 9999px; font-size: 0.875rem; margin-right: 0.5rem; margin-bottom: 0.5rem; '
+                                            f'display: inline-block;">🎖️ {char}</span>'
+                                            for char in value
+                                        ])
+                                        st.markdown(f"""
+                                        <div style="background-color: #18181b; padding: 1rem; border-radius: 0.5rem; 
+                                                    border: 1px solid #27272a; margin-bottom: 0.75rem;">
+                                            <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.5rem; 
+                                                       font-weight: 600;">🎖️ {label}</div>
+                                            <div>{chars_html}</div>
+                                        </div>
+                                        """, unsafe_allow_html=True)
+                                    else:
+                                        st.markdown(f"""
+                                        <div style="background-color: #18181b; padding: 1rem; border-radius: 0.5rem; 
+                                                    border: 1px solid #27272a; margin-bottom: 0.75rem;">
+                                            <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.25rem; 
+                                                       font-weight: 600;">🎖️ {label}</div>
+                                            <div style="color: #f4f4f5;">{value}</div>
+                                        </div>
+                                        """, unsafe_allow_html=True)
+                                
+                                elif field == 'unit_types':
+                                    # Check if value is a list (from FactionExhaustive)
+                                    if isinstance(value, list):
+                                        types_html = " ".join([
+                                            f'<span style="background-color: #3f3f46; color: #d4d4d8; padding: 0.25rem 0.75rem; '
+                                            f'border-radius: 9999px; font-size: 0.875rem; margin-right: 0.5rem; margin-bottom: 0.5rem; '
+                                            f'display: inline-block;">⚔️ {unit_type}</span>'
+                                            for unit_type in value
+                                        ])
+                                        st.markdown(f"""
+                                        <div style="background-color: #18181b; padding: 1rem; border-radius: 0.5rem; 
+                                                    border: 1px solid #27272a; margin-bottom: 0.75rem;">
+                                            <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.5rem; 
+                                                       font-weight: 600;">⚔️ {label}</div>
+                                            <div>{types_html}</div>
+                                        </div>
+                                        """, unsafe_allow_html=True)
+                                    else:
+                                        st.markdown(f"""
+                                        <div style="background-color: #18181b; padding: 1rem; border-radius: 0.5rem; 
+                                                    border: 1px solid #27272a; margin-bottom: 0.75rem;">
+                                            <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.25rem; 
+                                                       font-weight: 600;">⚔️ {label}</div>
+                                            <div style="color: #f4f4f5;">{value}</div>
+                                        </div>
+                                        """, unsafe_allow_html=True)
+                                
+                                elif field == 'starter_composition':
+                                    st.markdown(f"""
+                                    <div style="background: linear-gradient(135deg, #27272a 0%, #18181b 100%); 
+                                                padding: 1.5rem; border-radius: 0.75rem; border: 1px solid #3f3f46; margin-bottom: 0.75rem;">
+                                        <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.5rem; 
+                                                   font-weight: 600;">📦 {label}</div>
+                                        <div style="color: #f4f4f5; font-size: 1.1rem; font-weight: 600;">{value}</div>
+                                    </div>
+                                    """, unsafe_allow_html=True)
+                                
+                                else:
+                                    # Default formatting for other fields
+                                    st.markdown(f"""
+                                    <div style="background-color: #18181b; padding: 1rem; border-radius: 0.5rem; 
+                                                border: 1px solid #27272a; margin-bottom: 0.75rem;">
+                                        <div style="color: #a1a1aa; font-size: 0.875rem; margin-bottom: 0.25rem; 
+                                                   font-weight: 600;">{label}</div>
+                                        <div style="color: #f4f4f5;">{value}</div>
+                                    </div>
+                                    """, unsafe_allow_html=True)
                             else:
                                 # Show by source if different
                                 st.markdown(f"""
