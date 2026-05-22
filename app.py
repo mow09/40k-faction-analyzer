@@ -1,6 +1,8 @@
 import streamlit as st
+import random
+import time
 from pathlib import Path
-from src.data_loader import load_factions, load_factions_extended, load_factions_exhaustive, get_archetypes, get_complexity_levels, get_numeric_fields, get_available_data_files, load_factions_from_file, load_all_data_files, load_starter_guide
+from src.data_loader import load_factions, load_factions_extended, load_factions_exhaustive, get_archetypes, get_complexity_levels, get_numeric_fields, get_available_data_files, load_factions_from_file, load_all_data_files, load_starter_guide, load_quotes
 from src.filters import filter_factions
 from src.visualizations import create_radar_chart, create_comparison_radar, create_multi_comparison_radar, create_progress_bar, create_heatmap, create_parallel_coordinates, create_scatter_plot, create_scatter_matrix, create_box_plot, create_ranking_bar_chart, create_distribution_histograms
 
@@ -182,6 +184,9 @@ complexity_levels = get_complexity_levels()
 # Load starter guide data
 starter_guide = load_starter_guide()
 
+# Load quotes data
+quotes = load_quotes()
+
 # Get numeric fields dynamically
 if factions:
     numeric_fields = get_numeric_fields(factions[0])
@@ -217,30 +222,41 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# Faction selection criteria
-with st.expander("ℹ️ About the Faction Dataset"):
-    st.markdown("""
-    **Faction Selection Criteria**
+# Random quote generator with button and auto-refresh
+if "quote_index" not in st.session_state:
+    st.session_state.quote_index = 0
+if "last_quote_time" not in st.session_state:
+    st.session_state.last_quote_time = time.time()
+
+# Auto-refresh quote every 10 seconds
+current_time = time.time()
+if current_time - st.session_state.last_quote_time > 10:
+    st.session_state.quote_index = (st.session_state.quote_index + 1) % len(quotes) if quotes else 0
+    st.session_state.last_quote_time = current_time
+
+# Get current quote
+faction_names = list(quotes.keys()) if quotes else ["Space Marines"]
+current_faction = faction_names[st.session_state.quote_index]
+current_quote = quotes.get(current_faction, "The Emperor protects.")
+
+# Quote display with button
+col1, col2, col3 = st.columns([1, 2, 1])
+with col2:
+    st.markdown(f"""
+    <div style="text-align: center; padding: 1rem 0;">
+        <p style="margin: 0; color: #71717a; font-size: 1rem; font-style: italic;">
+            "{current_quote}"
+        </p>
+        <p style="margin: 0.5rem 0 0 0; color: #a1a1aa; font-size: 0.875rem; font-weight: 600;">
+            — {current_faction}
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
     
-    The factions in this dataset represent the main playable factions with full codex rulebooks in Warhammer 40k 10th edition. These are the core armies that Games Workshop actively supports with dedicated rules and model lines.
-    
-    **Coverage**: ~90% of tournament play and the primary choices for new players.
-    
-    **Categories**:
-    - **Imperium** (11 factions): Human civilization's military arms
-    - **Chaos** (5 factions): Corrupted forces of the Warp
-    - **Xenos** (10 factions): Alien races
-    
-    **Special Notes**:
-    - **Space Marines chapters**: Only 5 notable chapters listed separately (Black Templars, Blood Angels, Dark Angels, Space Wolves, Grey Knights). Base "Space Marines" represents generic Ultramarines-style playstyle.
-    - **Imperial Agents**: Missing (became standalone faction August 2024)
-    - **100+ other Space Marine chapters** exist but are not listed to keep data manageable.
-    
-    **Data Files**:
-    - `factions.json` - Core faction data with 10 fields per faction
-    - `factions_extended.json` - Extended data with 23 fields per faction (recommended)
-    - `factions_exhaustive.json` - Exhaustive data with 40+ fields per faction (for deep analysis)
-    """)
+    if st.button("🎲 New Quote", use_container_width=True):
+        st.session_state.quote_index = (st.session_state.quote_index + 1) % len(faction_names)
+        st.session_state.last_quote_time = time.time()
+        st.rerun()
 
 st.markdown("---")
 
@@ -435,12 +451,14 @@ with tab1:
                 group_color = group_colors.get(faction.faction_group, "#7f1d1d")
                 
                 # Faction details hero card
+                faction_quote = quotes.get(faction.name, "")
                 st.markdown(f"""
                 <div style="background: linear-gradient(135deg, {group_color}15 0%, {group_color}08 100%); 
                             border: 2px solid {group_color}; border-radius: 0.75rem; padding: 2rem; margin-bottom: 1.5rem;
                             box-shadow: 0 4px 20px {group_color}20;">
                     <h2 style="margin: 0; color: #f4f4f5; font-size: 2rem;">{faction.name}</h2>
                     <p style="margin: 0.5rem 0 0 0; color: #a1a1aa; font-size: 1.1rem;">{faction.style}</p>
+                    {f'<p style="margin: 0.75rem 0 0 0; color: #71717a; font-size: 0.95rem; font-style: italic;">"{faction_quote}"</p>' if faction_quote else ''}
                     <div style="margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
                         <span style="background-color: {group_color}; color: white; padding: 0.25rem 0.75rem; 
                                      border-radius: 9999px; font-size: 0.875rem; font-weight: 600;">{faction.archetype}</span>
@@ -975,3 +993,47 @@ with tab6:
                                     </div>
                                     """, unsafe_allow_html=True)
                                 st.markdown("</div>", unsafe_allow_html=True)
+        
+        # All quotes viewer section
+        st.markdown("---")
+        st.markdown("### 📜 All Faction Quotes")
+        st.markdown("Browse iconic quotes from all factions.")
+        
+        if quotes:
+            # Group quotes by faction group
+            group_colors = {
+                "Imperium": "#1e40af",
+                "Chaos": "#dc2626", 
+                "Xenos": "#065f46"
+            }
+            
+            # Get faction groups from current factions
+            faction_groups = {}
+            for faction in factions:
+                if faction.name in quotes:
+                    group = faction.faction_group
+                    if group not in faction_groups:
+                        faction_groups[group] = []
+                    faction_groups[group].append((faction.name, quotes[faction.name]))
+            
+            # Display by group
+            for group in ["Imperium", "Chaos", "Xenos"]:
+                if group in faction_groups:
+                    group_color = group_colors.get(group, "#7f1d1d")
+                    st.markdown(f"""
+                    <div style="background: linear-gradient(135deg, {group_color}15 0%, {group_color}08 100%); 
+                                border-left: 4px solid {group_color}; border-radius: 0.5rem; padding: 1rem; margin-bottom: 1rem;">
+                        <h3 style="margin: 0; color: #f4f4f5; font-size: 1.25rem;">{group}</h3>
+                    </div>
+                    """, unsafe_allow_html=True)
+                    
+                    for faction_name, quote in sorted(faction_groups[group]):
+                        st.markdown(f"""
+                        <div style="background-color: #18181b; padding: 0.75rem 1rem; border-radius: 0.5rem; 
+                                    border: 1px solid #27272a; margin-bottom: 0.5rem;">
+                            <div style="color: #f4f4f5; font-weight: 600; font-size: 0.95rem;">{faction_name}</div>
+                            <div style="color: #71717a; font-style: italic; font-size: 0.875rem; margin-top: 0.25rem;">"{quote}"</div>
+                        </div>
+                        """, unsafe_allow_html=True)
+        else:
+            st.info("No quotes available.")

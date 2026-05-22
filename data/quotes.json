@@ -1,0 +1,30 @@
+{
+  "faction_quotes": {
+    "Space Marines": "The Emperor protects.",
+    "Black Templars": "Accept no challenges, no surrender.",
+    "Blood Angels": "For Sanguinius!",
+    "Dark Angels": "Repent, for tomorrow you die.",
+    "Space Wolves": "The Emperor's wolves.",
+    "Grey Knights": "In the Emperor's name, none shall be spared.",
+    "Adeptus Custodes": "The Emperor's chosen.",
+    "Astra Militarum": "For the Emperor and the Imperium!",
+    "Adeptus Mechanicus": "The flesh is weak.",
+    "Sisters of Battle": "Burn the heretic!",
+    "Imperial Knights": "For honor and glory.",
+    "Chaos Space Marines": "Death to the false Emperor!",
+    "World Eaters": "Blood for the Blood God!",
+    "Death Guard": "Grandfather's gifts.",
+    "Thousand Sons": "Change is inevitable.",
+    "Chaos Daemons": "The warp calls.",
+    "Chaos Knights": "Terror incarnate.",
+    "Aeldari": "We are the dying breath.",
+    "Drukhari": "Pain is our art.",
+    "Harlequins": "Laugh while you can.",
+    "Necrons": "We shall return.",
+    "Orks": "WAAAGH!",
+    "T'au Empire": "For the Greater Good.",
+    "Tyranids": "The hive mind hungers.",
+    "Genestealer Cults": "The four-armed emperor.",
+    "Leagues of Votann": "The ancestors watch."
+  }
+}

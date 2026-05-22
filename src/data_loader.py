@@ -128,8 +128,8 @@ def get_available_data_files(data_dir: Path = Path(__file__).parent.parent / "da
     
     data_files = {}
     for file_path in data_dir.glob("*.json"):
-        # Skip README files, units.json, and starter_guide.json (different structures)
-        if file_path.name.lower().startswith("readme") or file_path.name == "units.json" or file_path.name == "starter_guide.json":
+        # Skip README files, units.json, starter_guide.json, and quotes.json (different structures)
+        if file_path.name.lower().startswith("readme") or file_path.name == "units.json" or file_path.name == "starter_guide.json" or file_path.name == "quotes.json":
             continue
         
         # Try to load the file to verify it's valid
@@ -199,8 +199,8 @@ def load_all_data_files(data_dir: Path = Path(__file__).parent.parent / "data") 
     
     all_data = {}
     for file_path in data_dir.glob("*.json"):
-        # Skip README files, units.json, and starter_guide.json (different structures)
-        if file_path.name.lower().startswith("readme") or file_path.name == "units.json" or file_path.name == "starter_guide.json":
+        # Skip README files, units.json, starter_guide.json, and quotes.json (different structures)
+        if file_path.name.lower().startswith("readme") or file_path.name == "units.json" or file_path.name == "starter_guide.json" or file_path.name == "quotes.json":
             continue
         
         try:
@@ -227,5 +227,23 @@ def load_starter_guide(data_dir: Path = Path(__file__).parent.parent / "data") -
     try:
         with open(starter_guide_path, "r") as f:
             return json.load(f)
+    except (json.JSONDecodeError, IOError):
+        return {}
+
+
+def load_quotes(data_dir: Path = Path(__file__).parent.parent / "data") -> Dict[str, str]:
+    """Load faction quotes from quotes.json.
+    
+    Returns a dict mapping faction names to their quotes.
+    """
+    quotes_path = data_dir / "quotes.json"
+    
+    if not quotes_path.exists():
+        return {}
+    
+    try:
+        with open(quotes_path, "r") as f:
+            data = json.load(f)
+            return data.get("faction_quotes", {})
     except (json.JSONDecodeError, IOError):
         return {}
