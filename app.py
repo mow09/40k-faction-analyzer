@@ -1,7 +1,14 @@
+import sys
+from pathlib import Path
+
+# Add current directory to Python path to ensure src module can be found
+current_dir = Path(__file__).parent
+if str(current_dir) not in sys.path:
+    sys.path.insert(0, str(current_dir))
+
 import streamlit as st
 import random
 import time
-from pathlib import Path
 from src.data_loader import load_factions, load_factions_extended, load_factions_exhaustive, get_archetypes, get_complexity_levels, get_numeric_fields, get_available_data_files, load_factions_from_file, load_all_data_files, load_starter_guide, load_quotes
 from src.filters import filter_factions
 from src.visualizations import create_radar_chart, create_comparison_radar, create_multi_comparison_radar, create_progress_bar, create_heatmap, create_parallel_coordinates, create_scatter_plot, create_scatter_matrix, create_box_plot, create_ranking_bar_chart, create_distribution_histograms
@@ -164,7 +171,11 @@ def get_data():
         return load_factions()
 
 # Get available data files
-available_data_files = get_available_data_files()
+try:
+    available_data_files = get_available_data_files()
+except Exception as e:
+    st.error(f"Failed to load available data files: {e}")
+    available_data_files = {}
 
 # Initialize data source in session state
 if "data_source" not in st.session_state:
@@ -177,15 +188,28 @@ if "data_source" not in st.session_state:
     else:
         st.session_state.data_source = None
 
-factions = get_data()
-archetypes = get_archetypes(factions)
+try:
+    factions = get_data()
+except Exception as e:
+    st.error(f"Failed to load faction data: {e}")
+    factions = []
+
+archetypes = get_archetypes(factions) if factions else []
 complexity_levels = get_complexity_levels()
 
 # Load starter guide data
-starter_guide = load_starter_guide()
+try:
+    starter_guide = load_starter_guide()
+except Exception as e:
+    st.error(f"Failed to load starter guide: {e}")
+    starter_guide = {}
 
 # Load quotes data
-quotes = load_quotes()
+try:
+    quotes = load_quotes()
+except Exception as e:
+    st.error(f"Failed to load quotes: {e}")
+    quotes = {}
 
 # Get numeric fields dynamically
 if factions:
@@ -231,7 +255,7 @@ if "last_quote_time" not in st.session_state:
 # Auto-refresh quote every 10 seconds
 current_time = time.time()
 if current_time - st.session_state.last_quote_time > 10:
-    st.session_state.quote_index = (st.session_state.quote_index + 1) % len(quotes) if quotes else 0
+    st.session_state.quote_index = random.randint(0, len(quotes) - 1) if quotes else 0
     st.session_state.last_quote_time = current_time
 
 # Get current quote
@@ -254,7 +278,7 @@ with col2:
     """, unsafe_allow_html=True)
     
     if st.button("🎲 New Quote", use_container_width=True):
-        st.session_state.quote_index = (st.session_state.quote_index + 1) % len(faction_names)
+        st.session_state.quote_index = random.randint(0, len(faction_names) - 1)
         st.session_state.last_quote_time = time.time()
         st.rerun()
 

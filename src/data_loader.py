@@ -2,6 +2,7 @@ from pydantic import BaseModel, Field, field_validator, ValidationError
 from typing import List, Optional, Union, Dict
 import json
 from pathlib import Path
+import streamlit as st
 
 
 class Faction(BaseModel):
@@ -214,6 +215,7 @@ def load_all_data_files(data_dir: Path = Path(__file__).parent.parent / "data") 
     return all_data
 
 
+@st.cache_data
 def load_starter_guide(data_dir: Path = Path(__file__).parent.parent / "data") -> Dict[str, Dict]:
     """Load starter guide data from starter_guide.json.
     
@@ -231,6 +233,7 @@ def load_starter_guide(data_dir: Path = Path(__file__).parent.parent / "data") -
         return {}
 
 
+@st.cache_data
 def load_quotes(data_dir: Path = Path(__file__).parent.parent / "data") -> Dict[str, str]:
     """Load faction quotes from quotes.json.
     
